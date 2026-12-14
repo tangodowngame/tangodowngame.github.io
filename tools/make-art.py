@@ -183,6 +183,28 @@ def button(line1, line2, colour2, title, logo=None):
   return svg(w, h, "".join(b), title)
 
 
+# The GitHub mark (Octicons mark-github, 16x16 grid). The star count is HTML text laid over the
+# empty second line by css/site.css and js/stars.js, so the picture only carries the logo and "GITHUB".
+GITHUB_MARK = ("M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49"
+  "-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21"
+  " 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08"
+  "-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92"
+  ".08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 "
+  ".21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z")
+
+
+def github_button():
+  w, h = 88, 31
+  b = [f'<rect width="{w}" height="{h}" fill="{SURFACE}"/>',
+       f'<rect width="{w}" height="1" fill="{CHROME}"/><rect width="1" height="{h}" fill="{CHROME}"/>',
+       f'<rect y="{h - 1}" width="{w}" height="1" fill="{BG}"/><rect x="{w - 1}" width="1" height="{h}" fill="{BG}"/>',
+       f'<rect x="2" y="2" width="{w - 4}" height="{h - 4}" fill="none" stroke="{BORDER}" stroke-width="1"/>',
+       f'<path shape-rendering="geometricPrecision" fill="{FG}" transform="translate(5 5.5) scale(1.25)" d="{GITHUB_MARK}"/>']
+  left, right = 30, w - 4
+  b.append(text("GITHUB", left + (right - left - text_width("GITHUB", 1)) // 2, 7, 1, FG))
+  return svg(w, h, "".join(b), "GitHub")
+
+
 def favicon():
   return logo_svg(LOGO_AMBER, 32, "Tango Down", ground=LOGO_BG)
 
@@ -204,6 +226,7 @@ def main():
   }
   for name, (l1, l2, col, title, *logo) in buttons.items():
     (out / f"{name}.svg").write_text(button(l1, l2, col, title, logo[0] if logo else None))
+  (out / "btn-github.svg").write_text(github_button())
   (out / "favicon.svg").write_text(favicon())
   (out / "logo.svg").write_text(logo_svg(LOGO_AMBER, 256, "Tango Down logo"))
   (out / "logo-contrast.svg").write_text(logo_svg(LOGO_DARK, 256, "Tango Down logo, for light backgrounds"))

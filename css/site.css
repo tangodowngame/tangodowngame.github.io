@@ -1,7 +1,7 @@
 /* Tango Down fan-site stylesheet.
    The nine brand tokens come from the game's interface spec; every other colour here is a
    mix of two of them. Layout follows a 2000s personal site: one fixed-width column, a left
-   navigation rail, bevelled boxes. No fonts, scripts or images are loaded from elsewhere. */
+   navigation rail, bevelled boxes. No fonts or images are loaded from elsewhere; the one script asks GitHub for the star count. */
 
 :root {
   --bg:      oklch(0.155 0.020 215);
@@ -127,6 +127,13 @@ h1 {
 
 .buttons { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px; padding: 6px 0 10px; }
 .buttons img, .ring img { image-rendering: pixelated; width: 88px; height: 31px; display: block; }
+.ghbtn { position: relative; display: block; width: 88px; height: 31px; text-decoration: none; }
+.ghbtn .gh-stars {
+  position: absolute; left: 30px; right: 4px; top: 16px; text-align: center; white-space: nowrap;
+  font-family: var(--font-mono); font-size: 10px; line-height: 10px; font-weight: 700;
+  letter-spacing: 0.04em; text-transform: uppercase; color: var(--accent);
+}
+.ghbtn:hover .gh-stars { color: var(--fg); }
 
 /* ─── content ──────────────────────────────────────────────────────── */
 .news { list-style: none; margin: 0; padding: 0; }
