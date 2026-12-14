@@ -214,11 +214,9 @@ def main():
   out.mkdir(exist_ok=True)
   (out / "banner.svg").write_text(banner())
   buttons = {
-    "btn-tango-down": ("TANGO DOWN", "DEMO SOON", ACCENT, "Tango Down, demo soon"),
     "btn-best-viewed": ("BEST VIEWED", "1024x768", MUTED, "Best viewed at 1024 by 768"),
     "btn-no-trackers": ("NO COOKIES", "NO TRACKERS", GO, "No cookies, no trackers"),
     "btn-hand-made": ("HAND MADE", "HTML + CSS", MUTED, "Hand made HTML and CSS"),
-    "btn-plan-lead": ("PLAN IT", "LEAD IT", ACCENT, "Plan it, then lead it"),
     "btn-ie6": ("WORKS", "GREAT", ACCENT, "Works great on Internet Explorer", ("ie6.png", 24, 23)),
     "btn-gamespy": ("GAMESPY", "SUPPORTED", GO, "GameSpy supported", ("gamespy.png", 23, 20)),
     "btn-y2k": ("Y2K", "COMPLIANT", GO, "Y2K compliant"),

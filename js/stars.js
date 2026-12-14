@@ -8,7 +8,7 @@
     .then(function (r) { return r.ok ? r.json() : Promise.reject(); })
     .then(function (d) {
       var n = d.stargazers_count;
-      if (typeof n !== 'number' || n < 1) return;
+      if (typeof n !== 'number') return;
       el.textContent = (n >= 1000 ? (n / 1000).toFixed(1).replace('.0', '') + 'K' : n) + (n === 1 ? ' star' : ' stars');
     })
     .catch(function () {});
