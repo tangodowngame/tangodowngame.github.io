@@ -100,9 +100,9 @@ LOGO_BG = "#030E11"
 
 def logo_body(ink):
   return (f'<g fill="{ink}" shape-rendering="geometricPrecision">'
-          f'<circle cx="128" cy="128" r="104" fill="none" stroke="{ink}" stroke-width="14"/>'
+          f'<g class="xh"><circle cx="128" cy="128" r="104" fill="none" stroke="{ink}" stroke-width="14"/>'
           '<rect x="122" y="6" width="12" height="44"/><rect x="122" y="206" width="12" height="44"/>'
-          '<rect x="6" y="122" width="44" height="12"/><rect x="206" y="122" width="44" height="12"/>'
+          '<rect x="6" y="122" width="44" height="12"/><rect x="206" y="122" width="44" height="12"/></g>'
           '<rect x="60" y="78" width="60" height="20"/><rect x="79" y="102" width="22" height="76"/>'
           '<rect x="132" y="78" width="20" height="100"/>'
           '<path d="M156 78H158A38 50 0 0 1 158 178H156V156H158A16 28 0 0 0 158 100H156Z"/>'
@@ -117,7 +117,7 @@ def logo_svg(ink, size, title, ground=None):
 
 # The banner moves with CSS inside the SVG: no script, and an <img> still plays it. A bar sweeps
 # left to right every six seconds and each column of graticule dots lights as it passes; two
-# contacts step across the empty middle. The motion stops for anyone who asks for less of it.
+# contacts step across the empty middle, and the sight round the logo slowly tightens and relaxes. The motion stops for anyone who asks for less of it.
 BANNER_STYLE = (
   "@keyframes lit{0%{fill:%(chrome)s;opacity:1}6%{fill:%(chrome)s;opacity:1}16%{fill:%(border)s;opacity:.55}"
   "100%{fill:%(border)s;opacity:.55}}"
@@ -128,7 +128,9 @@ BANNER_STYLE = (
   ".bar{animation:bar 6s linear infinite}"
   ".p1{animation:patrol 9s steps(15) infinite alternate}"
   ".p2{animation:patrol 12s steps(15) infinite alternate-reverse}"
-  "@media (prefers-reduced-motion:reduce){.w,.bar,.p1,.p2{animation:none}.bar{opacity:0}}"
+  "@keyframes aim{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.95);opacity:.8}}"
+  ".xh{transform-box:fill-box;transform-origin:center;animation:aim 5s ease-in-out infinite}"
+  "@media (prefers-reduced-motion:reduce){.w,.bar,.p1,.p2,.xh{animation:none}.bar{opacity:0}}"
 )
 
 
@@ -148,10 +150,9 @@ def banner():
   b.append(f'<rect class="p1" x="500" y="30" width="6" height="6" fill="{ACCENT}"/>')
   b.append(f'<rect class="p2" x="500" y="78" width="6" height="6" fill="{GO}"/>')
   # title
-  b.append(text("TANGO", 28, 20, 8, FG))
-  b.append(text("DOWN", 292, 20, 8, FG))
-  b.append(f'<rect x="28" y="84" width="{292 - 28 + text_width("DOWN", 8)}" height="2" fill="{BORDER}"/>')
-  b.append(text("2001", 28, 94, 2, ACCENT))
+  b.append(text("TANGO", 28, 26, 8, FG))
+  b.append(text("DOWN", 292, 26, 8, FG))
+  b.append(f'<rect x="28" y="90" width="{292 - 28 + text_width("DOWN", 8)}" height="2" fill="{BORDER}"/>')
   # the logo, right side
   b.append(f'<g transform="translate(648 6) scale({108 / 256})">{logo_body(ACCENT)}</g>')
   # scanlines
@@ -160,7 +161,7 @@ def banner():
   # bevelled edge
   b.append(f'<rect width="{w}" height="2" fill="{CHROME}" opacity="0.5"/><rect y="{h - 2}" width="{w}" height="2" fill="{BG}"/>')
   style = BANNER_STYLE.replace("%(chrome)s", CHROME).replace("%(border)s", BORDER)
-  return svg(w, h, "".join(b), "Tango Down, 2001", style)
+  return svg(w, h, "".join(b), "Tango Down", style)
 
 
 def button(line1, line2, colour2, title, logo=None):
