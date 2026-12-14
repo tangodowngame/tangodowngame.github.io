@@ -80,10 +80,33 @@ def cover(w, h, _dest_x):
   return finish(w, h, b)
 
 
+def thumbnail(w, h, _dest_x):
+  """The stack on the left, the name over the darkened door on the right, read at phone size."""
+  margin, scale = 64, 14
+  b = [
+    '<defs><linearGradient id="door" x1="0" x2="1" y1="0" y2="0">'
+    f'<stop offset="0" stop-color="{BG}" stop-opacity="0"/>'
+    f'<stop offset="0.45" stop-color="{BG}" stop-opacity="0.78"/>'
+    f'<stop offset="1" stop-color="{BG}" stop-opacity="0.9"/></linearGradient></defs>',
+    f'<rect x="{w - 560}" width="560" height="{h}" fill="url(#door)"/>',
+  ]
+  right = w - margin
+  logo = 150
+  b.append(f'<g transform="translate({right - logo} {margin}) scale({logo / 256})">{art.logo_body(ACCENT)}</g>')
+  for word, y in (("TANGO", 268), ("DOWN", 384)):
+    b.append(art.text(word, right - art.text_width(word, scale), y, scale, FG))
+  tag = "TACTICAL SHOOTER - DEMO"
+  tag_w = art.text_width(tag, 3)
+  b.append(f'<rect x="{right - tag_w}" y="{502}" width="{tag_w}" height="3" fill="{BORDER}"/>')
+  b.append(art.text(tag, right - tag_w, 520, 3, MUTED))
+  return finish(w, h, b)
+
+
 # name, size, crop of the shot (x, y, width, height), overlay
 ART = [
   ("itch-banner.png", (960, 320), (480, 230, 1120, 560), banner),
   ("itch-cover.png", (630, 500), (560, 150, 945, 750), cover),
+  ("youtube-thumbnail.png", (1280, 720), (0, 0, 1600, 900), thumbnail),
 ]
 
 
