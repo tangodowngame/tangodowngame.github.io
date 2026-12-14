@@ -165,8 +165,6 @@ ul.plain li { margin-bottom: 0.35em; }
 .shot:last-child { margin-bottom: 0; }
 .shot a { display: block; border: 2px solid; border-color: var(--bg) var(--bevel-light) var(--bevel-light) var(--bg); }
 .shot img { display: block; width: 100%; }
-.shot figcaption { padding-top: 6px; font-size: 13px; color: var(--muted); }
-.shot figcaption strong { color: var(--fg); font-weight: 600; }
 
 /* ─── footer ───────────────────────────────────────────────────────── */
 .footer { margin-top: 10px; padding: 10px 14px; text-align: center; }
@@ -216,7 +214,6 @@ ul.plain li { margin-bottom: 0.35em; }
 .reel figure { margin: 0; }
 .reel a { display: block; border: 2px solid; border-color: var(--bg) var(--bevel-light) var(--bevel-light) var(--bg); }
 .reel img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
-.reel figcaption { padding-top: 5px; font-size: 12px; color: var(--muted); }
 table.reqs { border: 2px solid var(--border); }
 @media (max-width: 720px) { .reel { grid-template-columns: 1fr; } }
 
