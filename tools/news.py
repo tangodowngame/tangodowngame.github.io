@@ -12,7 +12,7 @@ Run from the repository root:
 The news box in the left rail is copied onto every page. index.html holds the master copy;
 `post` adds to it and `sync` copies it out. The rail shows the newest five posts. Older posts
 move to news.html, which is made from the home page the first time it is needed, and the rail
-gets an "Older news" link. Posts from the last fourteen days carry a blinking NEW!.
+gets an "Older news" link. The newest three posts carry a blinking NEW!.
 """
 import argparse
 import datetime as dt
@@ -23,7 +23,7 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SIDEBAR_POSTS = 5
-NEW_DAYS = 14
+NEW_POSTS = 3
 
 RAIL = re.compile(
     r'(<div class="box side-extra">\s*<h2>News</h2>\s*<div class="box-body">\n)(.*?)(\s*</div>\s*</div>\s*</aside>)',
@@ -69,8 +69,8 @@ def read_posts(list_html):
 def render(posts, today, badge, indent):
     pad = ' ' * indent
     out = [f'{pad}<ul class="news">']
-    for day, body in posts:
-        new = ' <span class="new">NEW!</span>' if badge and (today - day).days < NEW_DAYS else ''
+    for index, (day, body) in enumerate(posts):
+        new = ' <span class="new">NEW!</span>' if badge and index < NEW_POSTS else ''
         out += [f'{pad}  <li>',
                 f'{pad}    <time datetime="{day.isoformat()}">{human(day)}</time>{new}',
                 f'{pad}    {body}',

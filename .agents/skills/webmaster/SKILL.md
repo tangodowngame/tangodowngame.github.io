@@ -77,7 +77,7 @@ Each line is one change a player would notice, labelled Added, Changed or Fixed.
 1. **Find out what changed.** Ask the owner, or read the game repository's log if they point you at it. Note the date the change happened. That is the post date, which is usually today.
 2. **Draft and show it.** Show the owner the post text and any page edits before touching the site. Wait for a yes.
 3. **Apply it.**
-   - Post news: `python3 tools/news.py post '<text with inline HTML>' [--date YYYY-MM-DD]`. It adds the post to the rail on every page, marks posts under 14 days old as NEW!, moves anything past the fifth post to `news.html` (created the first time), and stamps the date.
+   - Post news: `python3 tools/news.py post '<text with inline HTML>' [--date YYYY-MM-DD]`. It adds the post to the rail on every page, marks the newest three posts as NEW!, moves anything past the fifth post to `news.html` (created the first time), and stamps the date.
    - Hand edits to `index.html`'s news box (fixing a typo in an old post): edit it, then run `news.py sync`. `index.html` is the master copy and other pages are overwritten from it.
    - Changed `css/site.css` or `js/stars.js`: run `news.py bust` so returning visitors get the new file.
    - Other changes: edit the page, then run `news.py stamp`.

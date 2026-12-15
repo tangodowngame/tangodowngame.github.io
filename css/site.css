@@ -146,12 +146,17 @@ h1 {
 .news time { font-family: var(--font-mono); font-size: 12px; color: var(--accent); letter-spacing: 0.06em; }
 
 .cta {
-  display: inline-block; padding: 8px 18px;
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 9px 12px;
   border: 2px solid; border-color: var(--bevel-light) var(--bg) var(--bg) var(--bevel-light);
   background: var(--accent); color: var(--bg);
-  font-family: var(--font-display); font-size: 16px; font-weight: 600;
-  letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none;
+  font-family: var(--font-display); font-size: 14px; font-weight: 600; line-height: 1;
+  letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; white-space: nowrap;
 }
+.cta svg { width: 16px; height: 16px; flex: none; }
+/* The buttons share one row, each as wide as the row allows; they wrap only when the
+   window is too narrow to hold them. */
+.cta-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 0.9em; }
+.cta-row .cta { flex: 1 1 auto; }
 .cta:hover { background: color-mix(in oklch, var(--accent) 84%, var(--fg)); color: var(--bg); }
 
 table.facts { width: 100%; border-collapse: collapse; font-size: 14px; }
