@@ -24,10 +24,10 @@ Every visible change runs `news.py stamp`, so the "Last updated" date is accurat
 
 ## Writing a post
 
-A rail post is one or two sentences and at most one link. Say what happened and what the reader can do about it.
+A rail post is one or two sentences and at most one link. Write it for a player, as an invitation to something worth a look, not a log of the work done (ruled by the owner, 15 December 2026). "New screenshots from in game: the Finca after dark." not "Five new screens from a playtest of the Finca at night: the atrium, a stack on the door, the yard, the courtyard and the balcony."
 
 - Lead with the fact: "Beta build 0.2 is out." not "Big news, everyone!"
-- Give the specifics the reader needs: version, size, what changed, where to get it, and what it costs.
+- Keep the specifics (version, size, the list of changes) for the page the post links to: the downloads page, the media page. The rail says what there is and where to find it.
 - Link to the page with the detail rather than cramming it into the rail.
 - Write in British English, past or present tense, and the plain voice of the rest of the site.
 - Admit delays and problems plainly: "The demo has slipped to February. The Finca night lighting is not done."
@@ -44,7 +44,7 @@ Good:
 
 > Beta build 0.2 is out. It adds the Finca night mission and fixes the planner crash on Linux. <a href="links.html#discord">Testers can get it on the Discord.</a>
 
-> Six new screens of the Finca are up on the <a href="media.html">media page</a>.
+> New screenshots from in game: the Finca after dark. <a href="media.html">Have a look on the media page</a>.
 
 > The demo has slipped to February. The Finca night lighting is not finished.
 
