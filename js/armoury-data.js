@@ -1891,6 +1891,10 @@ window.ARMOURY = {
      "With the windowed magazine"
     ],
     [
+     "m203_m16a2-state_m203_hero",
+     "With the M203 grenade launcher"
+    ],
+    [
      "state_bolt_back",
      "Bolt back"
     ],
@@ -1975,6 +1979,18 @@ window.ARMOURY = {
       [
        "C-Mag drum, 100 rounds",
        5
+      ]
+     ]
+    ],
+    [
+     "Grenade launcher",
+     [
+      [
+       "None"
+      ],
+      [
+       "M203",
+       7
       ]
      ]
     ],
@@ -4047,6 +4063,1631 @@ window.ARMOURY = {
    "article": "CAR-15"
   },
   {
+   "id": "desert_eagle",
+   "kind": "pistols",
+   "name": "IMI Desert Eagle",
+   "calibre": ".50 AE",
+   "length": "273",
+   "triangles": "11,796",
+   "folder": "weapons/pistols/desert_eagle",
+   "about": "A Desert Eagle Mark XIX in .50 AE with the 6 inch barrel, in matt black with black rubber grips. The slide, safety levers, trigger, hammer and slide stop all move, and the 7-round magazine is loaded.",
+   "pics": [
+    [
+     "hero",
+     "Left, from the front"
+    ],
+    [
+     "right_hero",
+     "Right, from the front"
+    ],
+    [
+     "left",
+     "Left side"
+    ],
+    [
+     "right",
+     "Right side"
+    ],
+    [
+     "state_slide_locked_back",
+     "Slide locked back"
+    ],
+    [
+     "state_hammer_cocked",
+     "Hammer cocked"
+    ],
+    [
+     "state_magazine_out",
+     "Magazine out"
+    ],
+    [
+     "close_receiver_left",
+     "Receiver"
+    ],
+    [
+     "close_breech_bolt",
+     "The rotating bolt"
+    ],
+    [
+     "close_safety",
+     "Safety"
+    ],
+    [
+     "close_grip_left",
+     "Grip"
+    ],
+    [
+     "close_sights_from_behind",
+     "Sights"
+    ],
+    [
+     "close_muzzle",
+     "Muzzle"
+    ]
+   ],
+   "real": [
+    [
+     "Type",
+     "Semi-automatic pistol"
+    ],
+    [
+     "Country",
+     "United States and Israel"
+    ],
+    [
+     "In service",
+     "Made from 1983 to today"
+    ],
+    [
+     "Action",
+     "Gas-operated, rotating bolt"
+    ],
+    [
+     "Magazine",
+     "7 rounds"
+    ],
+    [
+     "Weight",
+     "2 kg"
+    ],
+    [
+     "Length",
+     "273 mm"
+    ],
+    [
+     "Barrel",
+     "152 mm"
+    ],
+    [
+     "Muzzle velocity",
+     "470 m/s"
+    ]
+   ],
+   "fits": [],
+   "history": [
+    "Magnum Research in the United States drew up the idea and applied for a patent in January 1983. Israel Military Industries turned it into a pistol that could be made and sold.",
+    "Most pistols work by recoil. This one takes gas from the barrel to turn a bolt, the way a rifle does, so that it can fire cartridges most pistols cannot. It weighs about twice as much as a Beretta, which has never stopped anybody in a film from carrying two."
+   ],
+   "article": "Desert_Eagle"
+  },
+  {
+   "id": "colt_python",
+   "kind": "pistols",
+   "name": "Colt Python",
+   "calibre": ".357 Magnum",
+   "length": "237",
+   "triangles": "11,978",
+   "folder": "weapons/pistols/colt_python",
+   "about": "A Colt Python with the 4 inch barrel, in polished blue that is almost black, with chequered walnut grips and gold medallions. The cylinder swings out and turns, and it holds six separate rounds.",
+   "pics": [
+    [
+     "hero",
+     "Left, from the front"
+    ],
+    [
+     "right_hero",
+     "Right, from the front"
+    ],
+    [
+     "left",
+     "Left side"
+    ],
+    [
+     "right",
+     "Right side"
+    ],
+    [
+     "state_cylinder_open_loaded",
+     "Cylinder out, loaded"
+    ],
+    [
+     "state_cylinder_open_empty_ejector_back",
+     "Cylinder out, empty, ejector back"
+    ],
+    [
+     "state_hammer_cocked",
+     "Hammer cocked"
+    ],
+    [
+     "close_cylinder",
+     "The cylinder"
+    ],
+    [
+     "close_chambers_loaded",
+     "Six rounds"
+    ],
+    [
+     "close_horse_and_latch",
+     "The horse and the latch"
+    ],
+    [
+     "close_lettering",
+     "Barrel lettering"
+    ],
+    [
+     "close_rib",
+     "The ventilated rib"
+    ],
+    [
+     "close_grip_left",
+     "Grip"
+    ],
+    [
+     "close_muzzle",
+     "Muzzle"
+    ]
+   ],
+   "real": [
+    [
+     "Type",
+     "Revolver"
+    ],
+    [
+     "Country",
+     "United States"
+    ],
+    [
+     "In service",
+     "Made from 1955 to 2005, and again from 2020"
+    ],
+    [
+     "Action",
+     "Double and single action"
+    ],
+    [
+     "Cylinder",
+     "6 rounds"
+    ],
+    [
+     "Weight",
+     "1.1 to 1.4 kg, depending on the barrel"
+    ],
+    [
+     "Barrel",
+     "102 mm (4 inches); others from 2.5 to 8 inches"
+    ]
+   ],
+   "fits": [],
+   "history": [
+    "Colt brought out the Python in 1955 as the best revolver it could make, and planned it first as a target pistol. It cost 125 dollars. One was made that year, about 300 had been made by the end of 1956, and more than 100,000 by 1969.",
+    "Colt said in October 1999 that it would stop, and the last special orders were filled in 2005. A new version went on sale in January 2020."
+   ],
+   "article": "Colt_Python"
+  },
+  {
+   "id": "hk_mp7",
+   "kind": "smgs",
+   "name": "HK MP7",
+   "calibre": "4.6x30 mm",
+   "length": "422",
+   "triangles": "21,336",
+   "folder": "weapons/smgs/hk_mp7",
+   "about": "The first MP7 of 2001, before the A1, with its wide butt, folding front grip, and low folding sights on a full-length rail. The smoky magazine holds 40 rounds. The length is with the stock in.",
+   "pics": [
+    [
+     "hero",
+     "Left, from the front"
+    ],
+    [
+     "right_hero",
+     "Right, from the front"
+    ],
+    [
+     "left",
+     "Left side"
+    ],
+    [
+     "right",
+     "Right side"
+    ],
+    [
+     "state_stock_out_left",
+     "Stock out"
+    ],
+    [
+     "state_front_grip_folded",
+     "Front grip folded"
+    ],
+    [
+     "state_magazine_20",
+     "With the 20-round magazine"
+    ],
+    [
+     "state_red_dot",
+     "With the red dot sight"
+    ],
+    [
+     "state_suppressor",
+     "With the suppressor"
+    ],
+    [
+     "state_sights_up",
+     "Sights up"
+    ],
+    [
+     "state_bolt_back",
+     "Bolt back"
+    ],
+    [
+     "state_magazine_out",
+     "Magazine out"
+    ],
+    [
+     "close_receiver_left",
+     "Receiver"
+    ],
+    [
+     "close_grip_and_trigger",
+     "Grip and trigger"
+    ],
+    [
+     "close_front_grip",
+     "Front grip"
+    ],
+    [
+     "close_magazine",
+     "The 40-round magazine"
+    ],
+    [
+     "close_sights_rear",
+     "Rear sight"
+    ],
+    [
+     "close_muzzle",
+     "Muzzle"
+    ]
+   ],
+   "real": [
+    [
+     "Type",
+     "Personal defence weapon"
+    ],
+    [
+     "Country",
+     "Germany"
+    ],
+    [
+     "In service",
+     "2001 to today"
+    ],
+    [
+     "Action",
+     "Gas-operated, rotating bolt"
+    ],
+    [
+     "Magazine",
+     "20, 30 or 40 rounds"
+    ],
+    [
+     "Weight",
+     "1.9 kg with an empty 20-round magazine"
+    ],
+    [
+     "Barrel",
+     "180 mm"
+    ],
+    [
+     "Rate of fire",
+     "950 rounds a minute"
+    ],
+    [
+     "Muzzle velocity",
+     "735 m/s"
+    ],
+    [
+     "Effective range",
+     "200 m"
+    ]
+   ],
+   "fits": [
+    [
+     "Stock",
+     [
+      [
+       "In"
+      ],
+      [
+       "Out",
+       4
+      ]
+     ]
+    ],
+    [
+     "Front grip",
+     [
+      [
+       "Down"
+      ],
+      [
+       "Folded",
+       5
+      ]
+     ]
+    ],
+    [
+     "Magazine",
+     [
+      [
+       "40 rounds"
+      ],
+      [
+       "20 rounds",
+       6
+      ]
+     ]
+    ],
+    [
+     "Sight",
+     [
+      [
+       "Folding iron sights"
+      ],
+      [
+       "Red dot",
+       7
+      ]
+     ]
+    ],
+    [
+     "Muzzle",
+     [
+      [
+       "Flash hider"
+      ],
+      [
+       "Suppressor",
+       8
+      ]
+     ]
+    ]
+   ],
+   "history": [
+    "In 1989 NATO asked for something the size of a submachine gun that could get through body armour. Heckler & Koch showed its answer in 1999 as the PDW, and it went into production in 2001 as the MP7.",
+    "This is that first version. In 2003 the MP7A1 replaced it, with a new pistol grip, a smaller stock and rails on its sides, and that is the one most people know."
+   ],
+   "article": "Heckler_%26_Koch_MP7"
+  },
+  {
+   "id": "steyr_tmp",
+   "kind": "smgs",
+   "name": "Steyr TMP",
+   "calibre": "9x19 mm",
+   "length": "282",
+   "triangles": "16,342",
+   "folder": "weapons/smgs/steyr_tmp",
+   "about": "A Steyr TMP with its one-piece dark plastic body, moulded front grip and loaded 30-round magazine. The bolt, cocking handle, trigger, selector and catches move, and a suppressor and a long barrel sleeve are options.",
+   "pics": [
+    [
+     "hero",
+     "Left, from the front"
+    ],
+    [
+     "right_hero",
+     "Right, from the front"
+    ],
+    [
+     "left",
+     "Left side"
+    ],
+    [
+     "right",
+     "Right side"
+    ],
+    [
+     "state_suppressed",
+     "With the suppressor"
+    ],
+    [
+     "state_with_sleeve",
+     "With the long barrel sleeve"
+    ],
+    [
+     "state_handle_back_left",
+     "Cocking handle back"
+    ],
+    [
+     "state_magazine_out",
+     "Magazine out"
+    ],
+    [
+     "close_receiver_left",
+     "Receiver"
+    ],
+    [
+     "close_front_grip",
+     "Front grip"
+    ],
+    [
+     "close_grip_and_trigger",
+     "Grip and trigger"
+    ],
+    [
+     "close_sight_line",
+     "Sights"
+    ],
+    [
+     "close_muzzle",
+     "Muzzle"
+    ]
+   ],
+   "real": [
+    [
+     "Type",
+     "Machine pistol"
+    ],
+    [
+     "Country",
+     "Austria"
+    ],
+    [
+     "In service",
+     "Made from 1992 to 2001"
+    ],
+    [
+     "Action",
+     "Short recoil, rotating barrel"
+    ],
+    [
+     "Magazine",
+     "15 or 30 rounds"
+    ],
+    [
+     "Weight",
+     "1.3 kg empty"
+    ],
+    [
+     "Length",
+     "282 mm"
+    ],
+    [
+     "Barrel",
+     "130 mm"
+    ],
+    [
+     "Rate of fire",
+     "850 to 900 rounds a minute"
+    ],
+    [
+     "Muzzle velocity",
+     "400 m/s"
+    ],
+    [
+     "Effective range",
+     "100 m"
+    ]
+   ],
+   "fits": [
+    [
+     "Muzzle",
+     [
+      [
+       "Plain"
+      ],
+      [
+       "Suppressor",
+       4
+      ],
+      [
+       "Long barrel sleeve",
+       5
+      ]
+     ]
+    ]
+   ],
+   "history": [
+    "Friedrich Aigner designed the TMP in 1989, and Steyr made it from 1992. It has no stock, only a grip at each end to hold on with.",
+    "In 2001 Steyr sold the design to Brügger & Thomet in Switzerland, who gave it a folding stock and a rail and called it the MP9."
+   ],
+   "article": "Steyr_TMP"
+  },
+  {
+   "id": "tec_9",
+   "kind": "smgs",
+   "name": "Intratec TEC-9",
+   "calibre": "9x19 mm",
+   "length": "317",
+   "triangles": "17,158",
+   "folder": "weapons/smgs/tec_9",
+   "about": "A full-size Intratec TEC-9 with its pierced barrel shroud, tubular receiver, black plastic lower half and loaded 32-round magazine.",
+   "pics": [
+    [
+     "hero",
+     "Left, from the front"
+    ],
+    [
+     "right_hero",
+     "Right, from the front"
+    ],
+    [
+     "left",
+     "Left side"
+    ],
+    [
+     "right",
+     "Right side"
+    ],
+    [
+     "state_bolt_back_left",
+     "Bolt back"
+    ],
+    [
+     "state_magazine_out",
+     "Magazine out"
+    ],
+    [
+     "close_receiver_left",
+     "Receiver"
+    ],
+    [
+     "close_shroud_right",
+     "The pierced shroud"
+    ],
+    [
+     "close_port_bolt_back",
+     "The open port"
+    ],
+    [
+     "close_grip_and_trigger",
+     "Grip and trigger"
+    ],
+    [
+     "close_sight_line",
+     "Sights"
+    ],
+    [
+     "close_muzzle",
+     "Muzzle"
+    ]
+   ],
+   "real": [
+    [
+     "Type",
+     "Semi-automatic pistol"
+    ],
+    [
+     "Country",
+     "United States"
+    ],
+    [
+     "In service",
+     "Made from 1984 to 2001"
+    ],
+    [
+     "Action",
+     "Blowback, closed bolt"
+    ],
+    [
+     "Magazine",
+     "10 to 50 rounds"
+    ],
+    [
+     "Weight",
+     "1.4 kg"
+    ],
+    [
+     "Length",
+     "317 mm"
+    ],
+    [
+     "Barrel",
+     "127 mm"
+    ],
+    [
+     "Muzzle velocity",
+     "360 m/s"
+    ],
+    [
+     "Effective range",
+     "50 m"
+    ]
+   ],
+   "fits": [],
+   "history": [
+    "The TEC-9 began as a cheap Swedish submachine gun that no government would buy. Intratec, the American branch of the company, sold it from 1984 as a pistol, made cheaply from moulded plastic and stamped steel.",
+    "An earlier version was too easy to turn back into a machine gun, so the American authorities made the company change how it worked. The TEC-9 was banned by name in California in 1989 and across the United States in 1994."
+   ],
+   "article": "Intratec_TEC-9"
+  },
+  {
+   "id": "ots_14_groza",
+   "kind": "rifles",
+   "name": "OTs-14 Groza",
+   "calibre": "9x39 mm",
+   "length": "565",
+   "triangles": "24,794",
+   "folder": "weapons/rifles/ots_14_groza",
+   "about": "An OTs-14 Groza in 9x39 mm, a bullpup on an AK receiver, with its sights in the carry handle, an upright foregrip and a curved 20-round magazine. Its suppressor takes the place of the foregrip.",
+   "pics": [
+    [
+     "hero",
+     "Left, from the front"
+    ],
+    [
+     "right_hero",
+     "Right, from the front"
+    ],
+    [
+     "left",
+     "Left side"
+    ],
+    [
+     "right",
+     "Right side"
+    ],
+    [
+     "state_suppressor_left",
+     "With the suppressor"
+    ],
+    [
+     "state_suppressor",
+     "With the suppressor, from the front"
+    ],
+    [
+     "state_bolt_back_lever_down",
+     "Bolt back"
+    ],
+    [
+     "state_magazine_dropping",
+     "Magazine coming out"
+    ],
+    [
+     "close_receiver_left",
+     "Receiver"
+    ],
+    [
+     "close_grip_and_trigger",
+     "Grip and trigger"
+    ],
+    [
+     "close_foregrip",
+     "Foregrip"
+    ],
+    [
+     "close_handguard",
+     "Handguard"
+    ],
+    [
+     "close_magazine",
+     "Magazine"
+    ],
+    [
+     "close_sights_from_behind",
+     "Sights"
+    ],
+    [
+     "close_muzzle",
+     "Muzzle"
+    ]
+   ],
+   "real": [
+    [
+     "Type",
+     "Bullpup assault rifle"
+    ],
+    [
+     "Country",
+     "Russia"
+    ],
+    [
+     "In service",
+     "1994 to today, in small numbers"
+    ],
+    [
+     "Action",
+     "Gas-operated, rotating bolt"
+    ],
+    [
+     "Magazine",
+     "20 rounds"
+    ],
+    [
+     "Length",
+     "565 mm"
+    ],
+    [
+     "Barrel",
+     "240 mm"
+    ],
+    [
+     "Rate of fire",
+     "700 to 750 rounds a minute"
+    ],
+    [
+     "Muzzle velocity",
+     "300 m/s"
+    ],
+    [
+     "Effective range",
+     "200 m"
+    ]
+   ],
+   "fits": [
+    [
+     "Muzzle",
+     [
+      [
+       "Sleeve and foregrip"
+      ],
+      [
+       "Suppressor",
+       4
+      ]
+     ]
+    ]
+   ],
+   "history": [
+    "Work began in December 1992, and the Groza was ready for production in early 1994. It was shown at a trade fair in Moscow that April, and the Ministry of Internal Affairs took it up soon after. The name means thunderstorm.",
+    "It is an AKS-74U inside, with the grip and trigger moved forward, and it fires the same heavy, slow cartridge as the AS Val. The bullet travels below the speed of sound, so with the suppressor on there is little left to hear."
+   ],
+   "article": "OTs-14_Groza"
+  },
+  {
+   "id": "barrett_m82",
+   "kind": "marksman",
+   "name": "Barrett M82A1",
+   "calibre": ".50 BMG",
+   "length": "1448",
+   "triangles": "31,132",
+   "folder": "weapons/marksman/barrett_m82",
+   "about": "A Barrett M82A1 with the 29 inch fluted barrel, arrowhead muzzle brake and ten-round magazine, in worn dark grey. The barrel recoils into the receiver. The 10x scope comes off, and the rifle has folding iron sights underneath it.",
+   "pics": [
+    [
+     "hero",
+     "Left, from the front"
+    ],
+    [
+     "right_hero",
+     "Right, from the front"
+    ],
+    [
+     "left",
+     "Left side"
+    ],
+    [
+     "right",
+     "Right side"
+    ],
+    [
+     "state_iron_sights_up",
+     "Without the scope, iron sights up"
+    ],
+    [
+     "state_no_scope_sights_down",
+     "Without the scope"
+    ],
+    [
+     "state_carry_handle_up",
+     "Carry handle up"
+    ],
+    [
+     "state_barrel_recoiled",
+     "Barrel recoiled"
+    ],
+    [
+     "state_bolt_back",
+     "Bolt back"
+    ],
+    [
+     "state_magazine_out_of_gun",
+     "Magazine out"
+    ],
+    [
+     "close_receiver_left",
+     "Receiver"
+    ],
+    [
+     "close_barrel_shroud",
+     "Barrel shroud"
+    ],
+    [
+     "close_grip_and_trigger",
+     "Grip and trigger"
+    ],
+    [
+     "close_magazine",
+     "Magazine"
+    ],
+    [
+     "close_muzzle",
+     "Muzzle brake"
+    ]
+   ],
+   "real": [
+    [
+     "Type",
+     "Anti-materiel rifle"
+    ],
+    [
+     "Country",
+     "United States"
+    ],
+    [
+     "In service",
+     "1989 to today"
+    ],
+    [
+     "Action",
+     "Recoil-operated, rotating bolt"
+    ],
+    [
+     "Magazine",
+     "10 rounds"
+    ],
+    [
+     "Weight",
+     "13.5 to 14.8 kg, depending on the barrel"
+    ],
+    [
+     "Length",
+     "1448 mm"
+    ],
+    [
+     "Barrel",
+     "737 mm"
+    ],
+    [
+     "Muzzle velocity",
+     "853 m/s"
+    ],
+    [
+     "Effective range",
+     "1,800 m"
+    ]
+   ],
+   "fits": [
+    [
+     "Sight",
+     [
+      [
+       "Fixed 10x scope"
+      ],
+      [
+       "Folding iron sights",
+       4
+      ]
+     ]
+    ]
+   ],
+   "history": [
+    "Ronnie Barrett designed it in 1982. The barrel slides back into the receiver with every shot, which takes enough of the kick away for one person to fire a heavy machine gun's cartridge from the shoulder.",
+    "Sweden was the first army to buy it, in 1989. The US Marines bought about 125 in 1990 for the Gulf War. It is meant for equipment more than for people, and bomb disposal teams use it to set off explosives from a distance."
+   ],
+   "article": "Barrett_M82"
+  },
+  {
+   "id": "walther_wa2000",
+   "kind": "marksman",
+   "name": "Walther WA 2000",
+   "calibre": "7.62x51 mm",
+   "length": "905",
+   "triangles": "28,805",
+   "folder": "weapons/marksman/walther_wa2000",
+   "about": "A first series Walther WA 2000, with its fluted barrel hung between two black rails and a dark walnut stock, cheek piece and fore-end. The butt adjusts, and the 3-9x scope comes off.",
+   "pics": [
+    [
+     "hero",
+     "Left, from the front"
+    ],
+    [
+     "right_hero",
+     "Right, from the front"
+    ],
+    [
+     "left",
+     "Left side"
+    ],
+    [
+     "right",
+     "Right side"
+    ],
+    [
+     "state_no_scope",
+     "Without the scope"
+    ],
+    [
+     "state_butt_out_and_down",
+     "Butt out and down"
+    ],
+    [
+     "state_bolt_back",
+     "Bolt back"
+    ],
+    [
+     "state_magazine_dropping",
+     "Magazine coming out"
+    ],
+    [
+     "close_receiver_left",
+     "Receiver"
+    ],
+    [
+     "close_frame_and_barrel",
+     "The frame and barrel"
+    ],
+    [
+     "close_stock_walnut_left",
+     "Walnut stock"
+    ],
+    [
+     "close_cheek_piece",
+     "Cheek piece"
+    ],
+    [
+     "close_grip_and_trigger",
+     "Grip and trigger"
+    ],
+    [
+     "close_scope_mount",
+     "Scope mount"
+    ],
+    [
+     "close_muzzle",
+     "Flash hider"
+    ]
+   ],
+   "real": [
+    [
+     "Type",
+     "Semi-automatic sniper rifle, bullpup"
+    ],
+    [
+     "Country",
+     "West Germany"
+    ],
+    [
+     "In service",
+     "Made until November 1988"
+    ],
+    [
+     "Action",
+     "Gas-operated, rotating bolt"
+    ],
+    [
+     "Magazine",
+     "6 rounds"
+    ],
+    [
+     "Weight",
+     "6.95 kg without its scope"
+    ],
+    [
+     "Length",
+     "905 mm"
+    ],
+    [
+     "Barrel",
+     "650 mm"
+    ],
+    [
+     "Effective range",
+     "700 m"
+    ],
+    [
+     "Number made",
+     "176"
+    ]
+   ],
+   "fits": [
+    [
+     "Sight",
+     [
+      [
+       "3-9x scope"
+      ],
+      [
+       "None",
+       4
+      ]
+     ]
+    ],
+    [
+     "Butt",
+     [
+      [
+       "In"
+      ],
+      [
+       "Out and down",
+       5
+      ]
+     ]
+    ]
+   ],
+   "history": [
+    "After the attack on the Munich Olympics in 1972, West German police wanted a better sniper rifle. Walther started with a clean sheet: the barrel is clamped at both ends and touches nothing in between, and the works sit behind the trigger to keep the rifle short.",
+    "It was so expensive that only 176 were made. Some German police units used it, and no army ever did."
+   ],
+   "article": "Walther_WA_2000"
+  },
+  {
+   "id": "sr_25",
+   "kind": "marksman",
+   "name": "SR-25 (Mk 11 Mod 0)",
+   "calibre": "7.62x51 mm",
+   "length": "1002",
+   "triangles": "29,742",
+   "folder": "weapons/marksman/sr_25",
+   "about": "A Knight's Armament SR-25 as the Mk 11 Mod 0, with a railed fore-end, a plain 20 inch barrel, a fixed stock, a 20-round magazine and a 10x scope. The long suppressor slides on over the barrel. The length is without it.",
+   "pics": [
+    [
+     "hero",
+     "Left, from the front"
+    ],
+    [
+     "right_hero",
+     "Right, from the front"
+    ],
+    [
+     "left",
+     "Left side"
+    ],
+    [
+     "right",
+     "Right side"
+    ],
+    [
+     "state_suppressed",
+     "With the suppressor"
+    ],
+    [
+     "state_without_scope_left",
+     "Without the scope"
+    ],
+    [
+     "state_sights_up",
+     "Without the scope, iron sights up"
+    ],
+    [
+     "state_suppressed_sights_up",
+     "Suppressor and iron sights"
+    ],
+    [
+     "state_handle_back_action_open",
+     "Action open"
+    ],
+    [
+     "state_magazine_out",
+     "Magazine out"
+    ],
+    [
+     "close_receiver_left",
+     "Receiver"
+    ],
+    [
+     "close_fore_end",
+     "Fore-end"
+    ],
+    [
+     "close_grip_and_trigger",
+     "Grip and trigger"
+    ],
+    [
+     "close_front_sight_up",
+     "Front sight up"
+    ],
+    [
+     "close_rear_sight_up",
+     "Rear sight up"
+    ],
+    [
+     "close_suppressor_joint",
+     "Where the suppressor meets the fore-end"
+    ],
+    [
+     "close_muzzle",
+     "Muzzle"
+    ]
+   ],
+   "real": [
+    [
+     "Type",
+     "Semi-automatic sniper rifle"
+    ],
+    [
+     "Country",
+     "United States"
+    ],
+    [
+     "In service",
+     "The Mk 11 Mod 0 from 2000 to 2017"
+    ],
+    [
+     "Action",
+     "Gas-operated, rotating bolt"
+    ],
+    [
+     "Magazine",
+     "20 rounds"
+    ],
+    [
+     "Barrel",
+     "508 mm"
+    ]
+   ],
+   "fits": [
+    [
+     "Sight",
+     [
+      [
+       "Fixed 10x scope"
+      ],
+      [
+       "Folding iron sights",
+       6
+      ]
+     ]
+    ],
+    [
+     "Muzzle",
+     [
+      [
+       "Plain"
+      ],
+      [
+       "Suppressor",
+       4
+      ]
+     ]
+    ]
+   ],
+   "history": [
+    "Eugene Stoner designed the AR-10 in the 1950s and lost to the M14. The smaller version of it became the M16. In the early 1990s he went to work for Knight's Armament and came back to the big one, and the SR-25 was the result.",
+    "American special operations forces took it in May 2000 as the Mk 11 Mod 0, with a 20 inch barrel and a suppressor that comes off quickly. It had been replaced by 2017."
+   ],
+   "article": "Knight%27s_Armament_Company_SR-25"
+  },
+  {
+   "id": "hk21",
+   "kind": "lmgs",
+   "name": "HK21E",
+   "calibre": "7.62x51 mm",
+   "length": "1141",
+   "triangles": "29,533",
+   "folder": "weapons/lmgs/hk21",
+   "about": "An HK21E in black, built on the G3's parts, with its 560 mm barrel and a 100-round box under the feed. A belt of brass rounds runs up from the box into the left side.",
+   "pics": [
+    [
+     "hero",
+     "Left, from the front"
+    ],
+    [
+     "right_hero",
+     "Right, from the front"
+    ],
+    [
+     "left",
+     "Left side"
+    ],
+    [
+     "right",
+     "Right side"
+    ],
+    [
+     "state_hanging_belt",
+     "With a loose belt"
+    ],
+    [
+     "state_box_off",
+     "Box and belt off"
+    ],
+    [
+     "state_no_ammunition",
+     "Empty box"
+    ],
+    [
+     "state_box_down",
+     "Box down"
+    ],
+    [
+     "state_feed_cover_open",
+     "Feed open"
+    ],
+    [
+     "state_barrel_swung_out",
+     "Barrel swung out"
+    ],
+    [
+     "state_barrel_drawn_back",
+     "Barrel drawn back"
+    ],
+    [
+     "state_bolt_back",
+     "Bolt back"
+    ],
+    [
+     "close_feed_left",
+     "The feed"
+    ],
+    [
+     "close_belt",
+     "The belt"
+    ],
+    [
+     "close_lower_left",
+     "Grip and selector"
+    ],
+    [
+     "close_barrel_handle",
+     "Barrel handle"
+    ],
+    [
+     "close_rear_sight",
+     "Rear sight"
+    ],
+    [
+     "close_muzzle",
+     "Muzzle"
+    ]
+   ],
+   "real": [
+    [
+     "Type",
+     "General-purpose machine gun"
+    ],
+    [
+     "Country",
+     "West Germany"
+    ],
+    [
+     "In service",
+     "1961 to today (the HK21 family)"
+    ],
+    [
+     "Action",
+     "Roller-delayed blowback"
+    ],
+    [
+     "Feed",
+     "Belt"
+    ],
+    [
+     "Weight",
+     "9.3 kg"
+    ],
+    [
+     "Length",
+     "1140 mm"
+    ],
+    [
+     "Barrel",
+     "560 mm"
+    ],
+    [
+     "Rate of fire",
+     "800 rounds a minute"
+    ],
+    [
+     "Muzzle velocity",
+     "840 m/s"
+    ]
+   ],
+   "fits": [
+    [
+     "Ammunition",
+     [
+      [
+       "100-round box"
+      ],
+      [
+       "Loose belt",
+       4
+      ],
+      [
+       "None",
+       5
+      ]
+     ]
+    ],
+    [
+     "Barrel",
+     [
+      [
+       "Fitted"
+      ],
+      [
+       "Swung out to change it",
+       9
+      ]
+     ]
+    ]
+   ],
+   "history": [
+    "Heckler & Koch made the first HK21 in 1961 by giving the G3 rifle a belt feed and a heavier barrel. This is the HK21E, the modernised version of the 1980s, with a longer barrel and a feed that is gentler on the belt.",
+    "US Navy SEALs used the HK21. Portugal made the HK21E under licence and kept it until 2019."
+   ],
+   "article": "Heckler_%26_Koch_HK21"
+  },
+  {
+   "id": "saiga_12",
+   "kind": "shotguns",
+   "name": "Saiga-12K",
+   "calibre": "12 gauge",
+   "length": "910",
+   "triangles": "23,530",
+   "folder": "weapons/shotguns/saiga_12",
+   "about": "A Saiga-12K in black enamelled steel, with a black plastic stock that folds to the left, low sights on the gas tube and an 8-round box magazine of red shells.",
+   "pics": [
+    [
+     "hero",
+     "Left, from the front"
+    ],
+    [
+     "right_hero",
+     "Right, from the front"
+    ],
+    [
+     "left",
+     "Left side"
+    ],
+    [
+     "right",
+     "Right side"
+    ],
+    [
+     "state_stock_folded_left",
+     "Stock folded"
+    ],
+    [
+     "state_stock_folded_right",
+     "Stock folded, right side"
+    ],
+    [
+     "state_bolt_back",
+     "Bolt back"
+    ],
+    [
+     "state_magazine_out",
+     "Magazine out"
+    ],
+    [
+     "close_receiver_right",
+     "Receiver, right side"
+    ],
+    [
+     "close_receiver_left",
+     "Receiver, left side"
+    ],
+    [
+     "close_magazine",
+     "Magazine"
+    ],
+    [
+     "close_grip_and_trigger",
+     "Grip and trigger"
+    ],
+    [
+     "close_hinge_left",
+     "Stock hinge"
+    ],
+    [
+     "close_sight_picture",
+     "The sight picture"
+    ],
+    [
+     "close_muzzle",
+     "Muzzle"
+    ]
+   ],
+   "real": [
+    [
+     "Type",
+     "Semi-automatic shotgun"
+    ],
+    [
+     "Country",
+     "Russia"
+    ],
+    [
+     "In service",
+     "Made from 1997 to today"
+    ],
+    [
+     "Action",
+     "Gas-operated, rotating bolt"
+    ],
+    [
+     "Magazine",
+     "8 rounds; others from 2 to 30"
+    ],
+    [
+     "Weight",
+     "3.5 kg"
+    ],
+    [
+     "Length",
+     "910 mm, or 670 mm with the stock folded"
+    ],
+    [
+     "Barrel",
+     "430 mm"
+    ],
+    [
+     "Effective range",
+     "70 m"
+    ]
+   ],
+   "fits": [
+    [
+     "Stock",
+     [
+      [
+       "Out"
+      ],
+      [
+       "Folded",
+       4
+      ]
+     ]
+    ]
+   ],
+   "history": [
+    "The Saiga-12 is a Kalashnikov scaled up to fire shotgun shells. Production began in 1997 for hunters and sport shooters, and police and security forces took to it as well.",
+    "The K is the short one with the folding stock. A magazine changes in a second or two, where a pump-action has to be filled a shell at a time."
+   ],
+   "article": "Saiga-12"
+  },
+  {
+   "id": "m203",
+   "kind": "launchers",
+   "name": "M203",
+   "calibre": "40x46 mm grenade",
+   "length": "302",
+   "triangles": "5,944",
+   "folder": "weapons/attachments",
+   "about": "An M203 grenade launcher under an M4A1. The short 9 inch barrel goes on the M4A1 and the long 12 inch one on the M16A2 and M16A4. The barrel slides forward to load, and the leaf sight folds up. The length and triangles are for the launcher with its short barrel.",
+   "pics": [
+    [
+     "state_m203_hero",
+     "On the M4A1"
+    ],
+    [
+     "state_m203_right_hero",
+     "On the M4A1, right side"
+    ],
+    [
+     "state_m203_left",
+     "Left side"
+    ],
+    [
+     "state_m203_right",
+     "Right side"
+    ],
+    [
+     "state_launcher_alone",
+     "The launcher and its sight"
+    ],
+    [
+     "state_launcher_alone_open",
+     "Open, with a grenade in it"
+    ],
+    [
+     "state_loading",
+     "Barrel forward to load"
+    ],
+    [
+     "state_grenade_alone",
+     "The grenade"
+    ],
+    [
+     "state_sight_up",
+     "Leaf sight up"
+    ],
+    [
+     "state_guard_open",
+     "Trigger guard open, for gloves"
+    ],
+    [
+     "m203_m16a2-state_m203_hero",
+     "On the M16A2"
+    ],
+    [
+     "m203_m16a4-state_m203_hero",
+     "On the M16A4"
+    ],
+    [
+     "close_launcher_left",
+     "The launcher"
+    ],
+    [
+     "close_leaf_up",
+     "The leaf sight"
+    ]
+   ],
+   "real": [
+    [
+     "Type",
+     "Under-barrel grenade launcher"
+    ],
+    [
+     "Country",
+     "United States"
+    ],
+    [
+     "In service",
+     "1969 to today"
+    ],
+    [
+     "Loading",
+     "Single shot; the barrel slides forward"
+    ],
+    [
+     "Weight",
+     "1.36 kg empty"
+    ],
+    [
+     "Length",
+     "305 mm with the short barrel, 380 mm with the long one"
+    ],
+    [
+     "Barrel",
+     "229 or 305 mm"
+    ],
+    [
+     "Muzzle velocity",
+     "76 m/s"
+    ],
+    [
+     "Effective range",
+     "150 m at a point, 350 m over an area"
+    ]
+   ],
+   "fits": [
+    [
+     "Rifle",
+     [
+      [
+       "M4A1, short barrel"
+      ],
+      [
+       "M16A2, long barrel",
+       10
+      ],
+      [
+       "M16A4, long barrel",
+       11
+      ]
+     ]
+    ],
+    [
+     "Leaf sight",
+     [
+      [
+       "Folded"
+      ],
+      [
+       "Up",
+       8
+      ]
+     ]
+    ]
+   ],
+   "history": [
+    "The M79 before it was a weapon on its own, and usually the main one its owner carried. AAI designed a launcher in 1967 and 1968 that hangs under a rifle instead, so one person could have both. It was the only part of a much larger rifle project that ever went into production.",
+    "It entered service in 1969. The Marine Corps began to replace it with the M320 in 2017."
+   ],
+   "article": "M203_grenade_launcher"
+  },
+  {
    "id": "glock_17",
    "kind": "pistols",
    "name": "Glock 17",
@@ -5023,6 +6664,10 @@ window.ARMOURY = {
      "With the C-Mag drum"
     ],
     [
+     "m203-state_m203_hero",
+     "The M4A1 with the M203 grenade launcher"
+    ],
+    [
      "m16a4-hero",
      "The M16A4"
     ],
@@ -5033,6 +6678,10 @@ window.ARMOURY = {
     [
      "m16a4-state_red_dot",
      "The M16A4 with the red dot sight"
+    ],
+    [
+     "m203_m16a4-state_m203_hero",
+     "The M16A4 with the M203"
     ],
     [
      "rear",
@@ -5098,7 +6747,7 @@ window.ARMOURY = {
       ],
       [
        "M16A4",
-       10
+       11
       ]
      ]
     ],
@@ -5139,6 +6788,22 @@ window.ARMOURY = {
       [
        "With a torch",
        6
+      ]
+     ]
+    ],
+    [
+     "Grenade launcher",
+     [
+      [
+       "None"
+      ],
+      [
+       "M203 on the M4A1",
+       10
+      ],
+      [
+       "M203 on the M16A4",
+       14
       ]
      ]
     ],
@@ -6422,11 +8087,35 @@ window.ARMOURY = {
    "length": "",
    "triangles": "",
    "folder": "weapons/grenades/smoke_nato",
-   "about": "A green smoke canister with a violet lid and lettering.",
+   "about": "Green smoke canisters with the lid and lettering in the colour of the smoke: violet, red, green and yellow, and a white one in a light green can.",
    "pics": [
     [
      "screenshot",
-     "Smoke grenade"
+     "Violet"
+    ],
+    [
+     "smoke_colours-hero",
+     "All five"
+    ],
+    [
+     "smoke_colours-state_red",
+     "Red"
+    ],
+    [
+     "smoke_colours-state_green",
+     "Green"
+    ],
+    [
+     "smoke_colours-state_yellow",
+     "Yellow"
+    ],
+    [
+     "smoke_colours-state_white",
+     "White"
+    ],
+    [
+     "smoke_colours-close_lids",
+     "The lids"
     ]
    ],
    "real": [
@@ -6451,10 +8140,36 @@ window.ARMOURY = {
      "146 mm tall"
     ]
    ],
-   "fits": [],
+   "fits": [
+    [
+     "Colour",
+     [
+      [
+       "Violet"
+      ],
+      [
+       "Red",
+       2
+      ],
+      [
+       "Green",
+       3
+      ],
+      [
+       "Yellow",
+       4
+      ],
+      [
+       "White",
+       5
+      ]
+     ]
+    ]
+   ],
    "history": [
     "This one is in the style of the M18. In 1942 the US Army asked for coloured smoke that could be seen from 10,000 feet away, to mark where its own men were. The first version did not make enough of it, and the M18 replaced it in September 1943.",
-    "It has hardly changed since. It marks a landing zone, or a target, or simply hides somebody running across a road."
+    "It has hardly changed since. It marks a landing zone, or a target, or simply hides somebody running across a road.",
+    "White smoke came in a grenade of its own, the AN-M8, in a light green can with a white top. It smokes for about two minutes and was in use from the 1940s to the 1990s."
    ],
    "article": "M18_smoke_grenade"
   },
@@ -6535,6 +8250,494 @@ window.ARMOURY = {
     [
      "screenshot",
      "Smoke grenade pouch"
+    ]
+   ]
+  },
+  {
+   "id": "night_vision",
+   "kind": "equipment",
+   "name": "Night vision goggles",
+   "calibre": "",
+   "length": "",
+   "triangles": "6,532",
+   "folder": "equipment/optics/an_pvs7",
+   "about": "Night vision goggles in the style of the AN/PVS-7, with one lens in front and two eyepieces behind, on a bracket that clamps to the front of the PASGT helmet. They swing up above the brow when they are not wanted.",
+   "pics": [
+    [
+     "state_helmet_down",
+     "On the helmet, down"
+    ],
+    [
+     "state_helmet_up",
+     "On the helmet, up"
+    ],
+    [
+     "state_goggles_front",
+     "From the front"
+    ],
+    [
+     "state_goggles_back",
+     "From behind"
+    ],
+    [
+     "state_glow_on",
+     "Switched on"
+    ],
+    [
+     "close_objective",
+     "Front lens"
+    ],
+    [
+     "close_eyepieces",
+     "Eyepieces"
+    ],
+    [
+     "close_hinge",
+     "Hinge"
+    ],
+    [
+     "close_switch",
+     "Switch"
+    ]
+   ],
+   "real": [
+    [
+     "Type",
+     "Night vision goggles"
+    ],
+    [
+     "Country",
+     "United States"
+    ],
+    [
+     "In service",
+     "1988 to today"
+    ],
+    [
+     "Magnification",
+     "None"
+    ],
+    [
+     "Field of view",
+     "40 degrees"
+    ],
+    [
+     "Weight",
+     "520 g, or 680 g with the head mount"
+    ]
+   ],
+   "fits": [
+    [
+     "Position",
+     [
+      [
+       "Down"
+      ],
+      [
+       "Up",
+       1
+      ]
+     ]
+    ],
+    [
+     "Power",
+     [
+      [
+       "Off"
+      ],
+      [
+       "On",
+       4
+      ]
+     ]
+    ]
+   ],
+   "history": [
+    "These are in the style of the AN/PVS-7, which entered service in 1988 in place of the older AN/PVS-5. One tube feeds both eyes, so there is one lens in front and two eyepieces behind.",
+    "American troops wore them in Panama and in the Gulf War. The single-eyed AN/PVS-14 has been taking over since."
+   ],
+   "article": "AN/PVS-7"
+  },
+  {
+   "id": "ballistic_shield",
+   "kind": "equipment",
+   "name": "Ballistic shield",
+   "calibre": "",
+   "length": "",
+   "triangles": "3,984",
+   "folder": "equipment/devices/ballistic_shield",
+   "about": "A black police entry shield for the left arm, gently curved, with a rubber edge and a thick laminated window in a bolted steel frame. Behind it are a handle, foam pads and a forearm strap. A white POLICE panel is an option.",
+   "pics": [
+    [
+     "state_front",
+     "Front"
+    ],
+    [
+     "state_with_panel",
+     "With the POLICE panel"
+    ],
+    [
+     "state_back",
+     "Behind"
+    ],
+    [
+     "close_window_front",
+     "The window"
+    ],
+    [
+     "close_handle_and_strap",
+     "Handle and strap"
+    ],
+    [
+     "close_window_back",
+     "The window from behind"
+    ]
+   ],
+   "real": [
+    [
+     "Type",
+     "Bullet-resistant shield"
+    ],
+    [
+     "Used by",
+     "Police and special units"
+    ],
+    [
+     "Material",
+     "Plastic fibre composites, sometimes with metal or ceramic"
+    ]
+   ],
+   "fits": [
+    [
+     "Front",
+     [
+      [
+       "Plain"
+      ],
+      [
+       "POLICE panel",
+       1
+      ]
+     ]
+    ]
+   ],
+   "history": [
+    "A ballistic shield is made much like the plate in a bulletproof vest, with a window of thick bulletproof glass. The first person through the door carries it, and everybody else stays behind them."
+   ],
+   "article": "Ballistic_shield"
+  },
+  {
+   "id": "battering_ram",
+   "kind": "equipment",
+   "name": "Battering ram",
+   "calibre": "",
+   "length": "580",
+   "triangles": "2,890",
+   "folder": "equipment/devices/battering_ram",
+   "about": "A steel door ram for one person, in chipped red enamel with a scraped and dented striking plate. The front handle swings between two stops.",
+   "pics": [
+    [
+     "hero",
+     "Left, from the front"
+    ],
+    [
+     "right_hero",
+     "Right, from the front"
+    ],
+    [
+     "left",
+     "Left side"
+    ],
+    [
+     "right",
+     "Right side"
+    ],
+    [
+     "state_handle_swung_forward",
+     "Handle forward"
+    ],
+    [
+     "state_handle_swung_back",
+     "Handle back"
+    ],
+    [
+     "state_plate_end",
+     "The business end"
+    ],
+    [
+     "close_striking_face",
+     "Striking plate"
+    ],
+    [
+     "close_front_handle",
+     "Front handle"
+    ],
+    [
+     "close_rear_handle",
+     "Rear handle"
+    ]
+   ],
+   "real": [
+    [
+     "Type",
+     "Hand-held door ram"
+    ],
+    [
+     "Used by",
+     "British police, fire services and armed forces (the Enforcer)"
+    ],
+    [
+     "Material",
+     "Hardened steel (the Enforcer)"
+    ],
+    [
+     "Weight",
+     "16 kg (the Enforcer)"
+    ],
+    [
+     "Length",
+     "580 mm (the Enforcer)"
+    ]
+   ],
+   "fits": [
+    [
+     "Front handle",
+     [
+      [
+       "Upright"
+      ],
+      [
+       "Forward",
+       4
+      ],
+      [
+       "Back",
+       5
+      ]
+     ]
+    ]
+   ],
+   "history": [
+    "This one is in the style of the Enforcer, which police in London carry in their vans. One officer can put more than three tonnes of force into a lock with it.",
+    "Officers have a string of names for it. The best is the big red key."
+   ],
+   "article": "Enforcer_(battering_ram)"
+  },
+  {
+   "id": "flexi_cuffs",
+   "kind": "equipment",
+   "name": "Flexi-cuffs",
+   "calibre": "",
+   "length": "",
+   "triangles": "1,156",
+   "folder": "equipment/devices/flexi_cuffs",
+   "about": "Throwaway nylon cuffs: two ridged black straps through one locking block. They come open, closed on the wrists, and folded under a rubber band for the pocket.",
+   "pics": [
+    [
+     "hero",
+     "Open"
+    ],
+    [
+     "state_closed",
+     "Closed"
+    ],
+    [
+     "state_closed_from_the_wrists",
+     "Closed, from the wrists"
+    ],
+    [
+     "state_folded",
+     "Folded"
+    ],
+    [
+     "close_block",
+     "The locking block"
+    ],
+    [
+     "close_ridges",
+     "The ridges"
+    ]
+   ],
+   "real": [
+    [
+     "Type",
+     "Disposable restraints"
+    ],
+    [
+     "In service",
+     "1965 to today"
+    ],
+    [
+     "Material",
+     "Nylon"
+    ]
+   ],
+   "fits": [
+    [
+     "Form",
+     [
+      [
+       "Open"
+      ],
+      [
+       "Closed",
+       1
+      ],
+      [
+       "Folded",
+       3
+      ]
+     ]
+    ]
+   ],
+   "history": [
+    "Plastic handcuffs date from 1965. They weigh next to nothing and cost very little, so police and soldiers carry them when they may have a lot of people to detain at once.",
+    "They only tighten, and they have to be cut off afterwards with a proper cutter."
+   ],
+   "article": "Plastic_handcuffs"
+  },
+  {
+   "id": "combat_knife",
+   "kind": "equipment",
+   "name": "Combat knife",
+   "calibre": "",
+   "length": "302",
+   "triangles": "3,742",
+   "folder": "equipment/devices/combat_knife",
+   "about": "A fighting and utility knife of the 1940s pattern, with a dark clip-point blade, a stacked leather grip and a round steel pommel. Its brown leather sheath has a strap that opens so the knife can be drawn.",
+   "pics": [
+    [
+     "state_knife_alone",
+     "The knife"
+    ],
+    [
+     "state_sheathed_front",
+     "In its sheath"
+    ],
+    [
+     "state_half_drawn",
+     "Half drawn"
+    ],
+    [
+     "state_sheath_alone",
+     "The sheath"
+    ],
+    [
+     "state_sheath_back",
+     "The sheath from behind"
+    ],
+    [
+     "close_clip",
+     "The point"
+    ],
+    [
+     "close_guard",
+     "Guard"
+    ],
+    [
+     "close_grip",
+     "Leather grip"
+    ],
+    [
+     "close_pommel",
+     "Pommel"
+    ],
+    [
+     "close_strap",
+     "Sheath strap"
+    ]
+   ],
+   "real": [
+    [
+     "Type",
+     "Fighting and utility knife"
+    ],
+    [
+     "Country",
+     "United States"
+    ],
+    [
+     "In service",
+     "1942 to today (the Marine Corps knife)"
+    ],
+    [
+     "Length",
+     "302 mm"
+    ],
+    [
+     "Blade",
+     "178 mm, clip point"
+    ],
+    [
+     "Weight",
+     "320 g"
+    ],
+    [
+     "Material",
+     "Carbon steel, with a leather grip"
+    ]
+   ],
+   "fits": [
+    [
+     "Sheath",
+     [
+      [
+       "Drawn"
+      ],
+      [
+       "In the sheath",
+       1
+      ]
+     ]
+    ]
+   ],
+   "history": [
+    "This is the pattern the US Marine Corps adopted on 23 November 1942. The quartermaster refused to order it at first and the commandant overruled them. The first batch was shipped on 27 January 1943.",
+    "Marines have used it for opening tins, digging and cutting wire as well as for fighting, which may be why it has lasted."
+   ],
+   "article": "Ka-Bar"
+  },
+  {
+   "id": "objective_bomb",
+   "kind": "equipment",
+   "name": "Time bomb",
+   "calibre": "",
+   "length": "",
+   "triangles": "5,836",
+   "folder": "equipment/devices/objective_bomb",
+   "about": "A film-prop time bomb for the defusal missions: a grey box in an open carry case, with a large red timer, three lamps, a key, five coloured wires and four taped parcels. Every wire has a cut version. It was invented for the game, and nothing about it works.",
+   "pics": [
+    [
+     "hero",
+     "Armed"
+    ],
+    [
+     "left",
+     "From the front"
+    ],
+    [
+     "state_all_wires_cut",
+     "All wires cut"
+    ],
+    [
+     "state_one_wire_cut",
+     "One wire cut"
+    ],
+    [
+     "state_lid_shut",
+     "Lid shut"
+    ],
+    [
+     "close_timer_face",
+     "The timer"
+    ],
+    [
+     "close_wires",
+     "The wires"
+    ],
+    [
+     "close_lamps_and_key",
+     "Lamps and key"
     ]
    ]
   },

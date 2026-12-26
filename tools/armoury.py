@@ -5,7 +5,7 @@
 
 ARMOURY is a checkout of the armoury repository. PROOFS holds a folder of review pictures for each gun
 (PROOFS/<id>/hero.jpg and so on), made there by tools/proof.py; it is ARMOURY/out/proofs unless given.
-An item with a single picture uses the screenshot.png beside its build.
+The picture called screenshot is the screenshot.png beside the item's build.
 
 Writes img/armoury/<id>/<picture>.jpg (1200 px wide), a small copy of each for the grid and the picture
 strip, and js/armoury-data.js. A picture with no source here stays as it was published, so one gun can be
@@ -35,17 +35,16 @@ def read(text):
         ident, kind, name, calibre, length, triangles, folder = [f.strip() for f in head.split('|')]
         if kind not in KINDS:
             sys.exit(f'armoury.py: {ident}: no kind called {kind}')
-        only = 'only' in lines
-        pics = [('screenshot', name)] if only else list(VIEWS)
+        pics = [('screenshot', name)] if 'only' in lines else [] if 'listed' in lines else list(VIEWS)
         words = []
         for line in lines:
             m = re.match(r'([a-z0-9_/]+): (.+)$', line)
             if m:
                 pics.append(m.groups())
-            elif line and line != 'only':
+            elif line and line not in ('only', 'listed'):
                 words.append(line)
         yield dict(id=ident, kind=kind, name=name, calibre=calibre, length=length, triangles=triangles,
-                   folder=folder, about=' '.join(words)), only, pics
+                   folder=folder, about=' '.join(words)), pics
 
 
 def facts(text):
@@ -86,7 +85,7 @@ def main():
     proofs = pathlib.Path(sys.argv[2]) if len(sys.argv) == 3 else armoury / 'out' / 'proofs'
     items, jobs, wanted, kept = [], [], set(), 0
     more = facts((ROOT / 'tools' / 'armoury-facts.txt').read_text())
-    for item, only, pics in read((ROOT / 'tools' / 'armoury.txt').read_text()):
+    for item, pics in read((ROOT / 'tools' / 'armoury.txt').read_text()):
         item['pics'] = [[name.replace('/', '-'), say] for name, say in pics]
         item.update(more.pop(item['id'], {}))
         names = [name for name, _ in pics]
@@ -98,7 +97,7 @@ def main():
         for name in names:
             # "m16a4/hero" is a picture from another folder: a version of the gun with a build of its own.
             folder, _, file = name.rpartition('/')
-            source = armoury / item['folder'] / 'screenshot.png' if only else proofs / (folder or item['id']) / f'{file}.jpg'
+            source = armoury / item['folder'] / 'screenshot.png' if name == 'screenshot' else proofs / (folder or item['id']) / f'{file}.jpg'
             stem = OUT / item['id'] / name.replace('/', '-')
             targets = [(stem.with_name(stem.name + suffix + '.jpg'), *size) for suffix, size in SIZES.items()]
             wanted |= {target[0] for target in targets}

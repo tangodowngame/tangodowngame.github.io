@@ -258,6 +258,7 @@ Rate of fire: 700 to 900 rounds a minute, in bursts of three
 Effective range: 550 m
 Article: M16_rifle
 Fit: Magazine | 30 rounds; 30 rounds with a window (state_window_magazine); C-Mag drum, 100 rounds (state_cmag)
+Fit: Grenade launcher | None; M203 (m203_m16a2/state_m203_hero)
 Fit: Muzzle | Flash hider; Suppressor (state_suppressor)
 The M16 went to Vietnam in the 1960s and became the standard American rifle in 1969. The M16A2 was the Marines' idea of how to improve it: a heavier barrel, a rear sight that adjusts properly, a round handguard and a stronger stock.
 
@@ -688,6 +689,7 @@ Fit: Version | M4A1; M16A4 (m16a4/hero)
 Fit: Sight | Carry handle; Red dot on the handle (state_red_dot)
 Fit: Magazine | 30 rounds; 30 rounds with a window (state_window_magazine); C-Mag drum, 100 rounds (state_cmag)
 Fit: Handguard | Plain; With a torch (state_torch)
+Fit: Grenade launcher | None; M203 on the M4A1 (m203/state_m203_hero); M203 on the M16A4 (m203_m16a4/state_m203_hero)
 Fit: Muzzle | Flash hider; Suppressor (state_suppressed)
 In 1982 the government asked Colt for a short version of the M16A2, and it entered service in 1994 as the M4. About four parts in five are the same as the rifle's. The M4A1 swaps the three-round burst for full automatic, which is why special forces chose it.
 
@@ -902,9 +904,270 @@ In service: 1943 to today (the M18)
 Weight: 540 g
 Size: 146 mm tall
 Article: M18_smoke_grenade
+Fit: Colour | Violet; Red (smoke_colours/state_red); Green (smoke_colours/state_green); Yellow (smoke_colours/state_yellow); White (smoke_colours/state_white)
 This one is in the style of the M18. In 1942 the US Army asked for coloured smoke that could be seen from 10,000 feet away, to mark where its own men were. The first version did not make enough of it, and the M18 replaced it in September 1943.
 
 It has hardly changed since. It marks a landing zone, or a target, or simply hides somebody running across a road.
+
+White smoke came in a grenade of its own, the AN-M8, in a light green can with a white top. It smokes for about two minutes and was in use from the 1940s to the 1990s.
+
+# desert_eagle
+Type: Semi-automatic pistol
+Country: United States and Israel
+In service: Made from 1983 to today
+Action: Gas-operated, rotating bolt
+Magazine: 7 rounds
+Weight: 2 kg
+Length: 273 mm
+Barrel: 152 mm
+Muzzle velocity: 470 m/s
+Article: Desert_Eagle
+Magnum Research in the United States drew up the idea and applied for a patent in January 1983. Israel Military Industries turned it into a pistol that could be made and sold.
+
+Most pistols work by recoil. This one takes gas from the barrel to turn a bolt, the way a rifle does, so that it can fire cartridges most pistols cannot. It weighs about twice as much as a Beretta, which has never stopped anybody in a film from carrying two.
+
+# colt_python
+Type: Revolver
+Country: United States
+In service: Made from 1955 to 2005, and again from 2020
+Action: Double and single action
+Cylinder: 6 rounds
+Weight: 1.1 to 1.4 kg, depending on the barrel
+Barrel: 102 mm (4 inches); others from 2.5 to 8 inches
+Article: Colt_Python
+Colt brought out the Python in 1955 as the best revolver it could make, and planned it first as a target pistol. It cost 125 dollars. One was made that year, about 300 had been made by the end of 1956, and more than 100,000 by 1969.
+
+Colt said in October 1999 that it would stop, and the last special orders were filled in 2005. A new version went on sale in January 2020.
+
+# hk_mp7
+Type: Personal defence weapon
+Country: Germany
+In service: 2001 to today
+Action: Gas-operated, rotating bolt
+Magazine: 20, 30 or 40 rounds
+Weight: 1.9 kg with an empty 20-round magazine
+Barrel: 180 mm
+Rate of fire: 950 rounds a minute
+Muzzle velocity: 735 m/s
+Effective range: 200 m
+Article: Heckler_%26_Koch_MP7
+Fit: Stock | In; Out (state_stock_out_left)
+Fit: Front grip | Down; Folded (state_front_grip_folded)
+Fit: Magazine | 40 rounds; 20 rounds (state_magazine_20)
+Fit: Sight | Folding iron sights; Red dot (state_red_dot)
+Fit: Muzzle | Flash hider; Suppressor (state_suppressor)
+In 1989 NATO asked for something the size of a submachine gun that could get through body armour. Heckler & Koch showed its answer in 1999 as the PDW, and it went into production in 2001 as the MP7.
+
+This is that first version. In 2003 the MP7A1 replaced it, with a new pistol grip, a smaller stock and rails on its sides, and that is the one most people know.
+
+# steyr_tmp
+Type: Machine pistol
+Country: Austria
+In service: Made from 1992 to 2001
+Action: Short recoil, rotating barrel
+Magazine: 15 or 30 rounds
+Weight: 1.3 kg empty
+Length: 282 mm
+Barrel: 130 mm
+Rate of fire: 850 to 900 rounds a minute
+Muzzle velocity: 400 m/s
+Effective range: 100 m
+Article: Steyr_TMP
+Fit: Muzzle | Plain; Suppressor (state_suppressed); Long barrel sleeve (state_with_sleeve)
+Friedrich Aigner designed the TMP in 1989, and Steyr made it from 1992. It has no stock, only a grip at each end to hold on with.
+
+In 2001 Steyr sold the design to Brügger & Thomet in Switzerland, who gave it a folding stock and a rail and called it the MP9.
+
+# tec_9
+Type: Semi-automatic pistol
+Country: United States
+In service: Made from 1984 to 2001
+Action: Blowback, closed bolt
+Magazine: 10 to 50 rounds
+Weight: 1.4 kg
+Length: 317 mm
+Barrel: 127 mm
+Muzzle velocity: 360 m/s
+Effective range: 50 m
+Article: Intratec_TEC-9
+The TEC-9 began as a cheap Swedish submachine gun that no government would buy. Intratec, the American branch of the company, sold it from 1984 as a pistol, made cheaply from moulded plastic and stamped steel.
+
+An earlier version was too easy to turn back into a machine gun, so the American authorities made the company change how it worked. The TEC-9 was banned by name in California in 1989 and across the United States in 1994.
+
+# ots_14_groza
+Type: Bullpup assault rifle
+Country: Russia
+In service: 1994 to today, in small numbers
+Action: Gas-operated, rotating bolt
+Magazine: 20 rounds
+Length: 565 mm
+Barrel: 240 mm
+Rate of fire: 700 to 750 rounds a minute
+Muzzle velocity: 300 m/s
+Effective range: 200 m
+Article: OTs-14_Groza
+Fit: Muzzle | Sleeve and foregrip; Suppressor (state_suppressor_left)
+Work began in December 1992, and the Groza was ready for production in early 1994. It was shown at a trade fair in Moscow that April, and the Ministry of Internal Affairs took it up soon after. The name means thunderstorm.
+
+It is an AKS-74U inside, with the grip and trigger moved forward, and it fires the same heavy, slow cartridge as the AS Val. The bullet travels below the speed of sound, so with the suppressor on there is little left to hear.
+
+# barrett_m82
+Type: Anti-materiel rifle
+Country: United States
+In service: 1989 to today
+Action: Recoil-operated, rotating bolt
+Magazine: 10 rounds
+Weight: 13.5 to 14.8 kg, depending on the barrel
+Length: 1448 mm
+Barrel: 737 mm
+Muzzle velocity: 853 m/s
+Effective range: 1,800 m
+Article: Barrett_M82
+Fit: Sight | Fixed 10x scope; Folding iron sights (state_iron_sights_up)
+Ronnie Barrett designed it in 1982. The barrel slides back into the receiver with every shot, which takes enough of the kick away for one person to fire a heavy machine gun's cartridge from the shoulder.
+
+Sweden was the first army to buy it, in 1989. The US Marines bought about 125 in 1990 for the Gulf War. It is meant for equipment more than for people, and bomb disposal teams use it to set off explosives from a distance.
+
+# walther_wa2000
+Type: Semi-automatic sniper rifle, bullpup
+Country: West Germany
+In service: Made until November 1988
+Action: Gas-operated, rotating bolt
+Magazine: 6 rounds
+Weight: 6.95 kg without its scope
+Length: 905 mm
+Barrel: 650 mm
+Effective range: 700 m
+Number made: 176
+Article: Walther_WA_2000
+Fit: Sight | 3-9x scope; None (state_no_scope)
+Fit: Butt | In; Out and down (state_butt_out_and_down)
+After the attack on the Munich Olympics in 1972, West German police wanted a better sniper rifle. Walther started with a clean sheet: the barrel is clamped at both ends and touches nothing in between, and the works sit behind the trigger to keep the rifle short.
+
+It was so expensive that only 176 were made. Some German police units used it, and no army ever did.
+
+# sr_25
+Type: Semi-automatic sniper rifle
+Country: United States
+In service: The Mk 11 Mod 0 from 2000 to 2017
+Action: Gas-operated, rotating bolt
+Magazine: 20 rounds
+Barrel: 508 mm
+Article: Knight%27s_Armament_Company_SR-25
+Fit: Sight | Fixed 10x scope; Folding iron sights (state_sights_up)
+Fit: Muzzle | Plain; Suppressor (state_suppressed)
+Eugene Stoner designed the AR-10 in the 1950s and lost to the M14. The smaller version of it became the M16. In the early 1990s he went to work for Knight's Armament and came back to the big one, and the SR-25 was the result.
+
+American special operations forces took it in May 2000 as the Mk 11 Mod 0, with a 20 inch barrel and a suppressor that comes off quickly. It had been replaced by 2017.
+
+# hk21
+Type: General-purpose machine gun
+Country: West Germany
+In service: 1961 to today (the HK21 family)
+Action: Roller-delayed blowback
+Feed: Belt
+Weight: 9.3 kg
+Length: 1140 mm
+Barrel: 560 mm
+Rate of fire: 800 rounds a minute
+Muzzle velocity: 840 m/s
+Article: Heckler_%26_Koch_HK21
+Fit: Ammunition | 100-round box; Loose belt (state_hanging_belt); None (state_box_off)
+Fit: Barrel | Fitted; Swung out to change it (state_barrel_swung_out)
+Heckler & Koch made the first HK21 in 1961 by giving the G3 rifle a belt feed and a heavier barrel. This is the HK21E, the modernised version of the 1980s, with a longer barrel and a feed that is gentler on the belt.
+
+US Navy SEALs used the HK21. Portugal made the HK21E under licence and kept it until 2019.
+
+# saiga_12
+Type: Semi-automatic shotgun
+Country: Russia
+In service: Made from 1997 to today
+Action: Gas-operated, rotating bolt
+Magazine: 8 rounds; others from 2 to 30
+Weight: 3.5 kg
+Length: 910 mm, or 670 mm with the stock folded
+Barrel: 430 mm
+Effective range: 70 m
+Article: Saiga-12
+Fit: Stock | Out; Folded (state_stock_folded_left)
+The Saiga-12 is a Kalashnikov scaled up to fire shotgun shells. Production began in 1997 for hunters and sport shooters, and police and security forces took to it as well.
+
+The K is the short one with the folding stock. A magazine changes in a second or two, where a pump-action has to be filled a shell at a time.
+
+# m203
+Type: Under-barrel grenade launcher
+Country: United States
+In service: 1969 to today
+Loading: Single shot; the barrel slides forward
+Weight: 1.36 kg empty
+Length: 305 mm with the short barrel, 380 mm with the long one
+Barrel: 229 or 305 mm
+Muzzle velocity: 76 m/s
+Effective range: 150 m at a point, 350 m over an area
+Article: M203_grenade_launcher
+Fit: Rifle | M4A1, short barrel; M16A2, long barrel (m203_m16a2/state_m203_hero); M16A4, long barrel (m203_m16a4/state_m203_hero)
+Fit: Leaf sight | Folded; Up (state_sight_up)
+The M79 before it was a weapon on its own, and usually the main one its owner carried. AAI designed a launcher in 1967 and 1968 that hangs under a rifle instead, so one person could have both. It was the only part of a much larger rifle project that ever went into production.
+
+It entered service in 1969. The Marine Corps began to replace it with the M320 in 2017.
+
+# night_vision
+Type: Night vision goggles
+Country: United States
+In service: 1988 to today
+Magnification: None
+Field of view: 40 degrees
+Weight: 520 g, or 680 g with the head mount
+Article: AN/PVS-7
+Fit: Position | Down; Up (state_helmet_up)
+Fit: Power | Off; On (state_glow_on)
+These are in the style of the AN/PVS-7, which entered service in 1988 in place of the older AN/PVS-5. One tube feeds both eyes, so there is one lens in front and two eyepieces behind.
+
+American troops wore them in Panama and in the Gulf War. The single-eyed AN/PVS-14 has been taking over since.
+
+# ballistic_shield
+Type: Bullet-resistant shield
+Used by: Police and special units
+Material: Plastic fibre composites, sometimes with metal or ceramic
+Article: Ballistic_shield
+Fit: Front | Plain; POLICE panel (state_with_panel)
+A ballistic shield is made much like the plate in a bulletproof vest, with a window of thick bulletproof glass. The first person through the door carries it, and everybody else stays behind them.
+
+# battering_ram
+Type: Hand-held door ram
+Used by: British police, fire services and armed forces (the Enforcer)
+Material: Hardened steel (the Enforcer)
+Weight: 16 kg (the Enforcer)
+Length: 580 mm (the Enforcer)
+Article: Enforcer_(battering_ram)
+Fit: Front handle | Upright; Forward (state_handle_swung_forward); Back (state_handle_swung_back)
+This one is in the style of the Enforcer, which police in London carry in their vans. One officer can put more than three tonnes of force into a lock with it.
+
+Officers have a string of names for it. The best is the big red key.
+
+# flexi_cuffs
+Type: Disposable restraints
+In service: 1965 to today
+Material: Nylon
+Article: Plastic_handcuffs
+Fit: Form | Open; Closed (state_closed); Folded (state_folded)
+Plastic handcuffs date from 1965. They weigh next to nothing and cost very little, so police and soldiers carry them when they may have a lot of people to detain at once.
+
+They only tighten, and they have to be cut off afterwards with a proper cutter.
+
+# combat_knife
+Type: Fighting and utility knife
+Country: United States
+In service: 1942 to today (the Marine Corps knife)
+Length: 302 mm
+Blade: 178 mm, clip point
+Weight: 320 g
+Material: Carbon steel, with a leather grip
+Article: Ka-Bar
+Fit: Sheath | Drawn; In the sheath (state_sheathed_front)
+This is the pattern the US Marine Corps adopted on 23 November 1942. The quartermaster refused to order it at first and the commandant overruled them. The first batch was shipped on 27 January 1943.
+
+Marines have used it for opening tins, digging and cutting wire as well as for fighting, which may be why it has lasted.
 
 # pasgt
 Type: Combat helmet

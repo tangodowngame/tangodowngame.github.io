@@ -6,6 +6,8 @@ about it (the alt text of its main picture, and shown on the page only if armour
 for it), then one line a picture, "file: caption". An item gets the four standard views first
 (hero, right_hero, left, right). "m16a4/hero: caption" takes a picture from another folder, for a version with
 a build of its own. A line reading "only" means the item's one picture is the screenshot.png beside its build.
+A line reading "listed" leaves out the four standard views: the item has the pictures it lists and no others, and
+"screenshot: caption" is the one beside its build.
 
 # rpg_7 | launchers | RPG-7V | 85 mm rocket | 1323 | 19,212 | weapons/launchers/rpg_7
 An RPG-7V with a wooden heat guard, folding iron sights and both grips. The tube is open right through from the venturi to the muzzle, and the PG-7V rocket slides out of the front. The PGO-7 optical sight on its side bracket is an option. The length is with the rocket loaded; the launcher alone is 950 mm.
@@ -185,6 +187,7 @@ An M16A2 with its carry handle forged into the upper receiver, round ribbed hand
 state_suppressor: With the suppressor
 state_cmag: With the C-Mag
 state_window_magazine: With the windowed magazine
+m203_m16a2/state_m203_hero: With the M203 grenade launcher
 state_bolt_back: Bolt back
 state_magazine_out: Magazine out
 close_carry_handle: Carry handle
@@ -390,6 +393,178 @@ close_carry_handle: Carry handle
 close_handguard: Handguard
 close_front_sight_and_muzzle: Front sight and muzzle
 
+# desert_eagle | pistols | IMI Desert Eagle | .50 AE | 273 | 11,796 | weapons/pistols/desert_eagle
+A Desert Eagle Mark XIX in .50 AE with the 6 inch barrel, in matt black with black rubber grips. The slide, safety levers, trigger, hammer and slide stop all move, and the 7-round magazine is loaded.
+state_slide_locked_back: Slide locked back
+state_hammer_cocked: Hammer cocked
+state_magazine_out: Magazine out
+close_receiver_left: Receiver
+close_breech_bolt: The rotating bolt
+close_safety: Safety
+close_grip_left: Grip
+close_sights_from_behind: Sights
+close_muzzle: Muzzle
+
+# colt_python | pistols | Colt Python | .357 Magnum | 237 | 11,978 | weapons/pistols/colt_python
+A Colt Python with the 4 inch barrel, in polished blue that is almost black, with chequered walnut grips and gold medallions. The cylinder swings out and turns, and it holds six separate rounds.
+state_cylinder_open_loaded: Cylinder out, loaded
+state_cylinder_open_empty_ejector_back: Cylinder out, empty, ejector back
+state_hammer_cocked: Hammer cocked
+close_cylinder: The cylinder
+close_chambers_loaded: Six rounds
+close_horse_and_latch: The horse and the latch
+close_lettering: Barrel lettering
+close_rib: The ventilated rib
+close_grip_left: Grip
+close_muzzle: Muzzle
+
+# hk_mp7 | smgs | HK MP7 | 4.6x30 mm | 422 | 21,336 | weapons/smgs/hk_mp7
+The first MP7 of 2001, before the A1, with its wide butt, folding front grip, and low folding sights on a full-length rail. The smoky magazine holds 40 rounds. The length is with the stock in.
+state_stock_out_left: Stock out
+state_front_grip_folded: Front grip folded
+state_magazine_20: With the 20-round magazine
+state_red_dot: With the red dot sight
+state_suppressor: With the suppressor
+state_sights_up: Sights up
+state_bolt_back: Bolt back
+state_magazine_out: Magazine out
+close_receiver_left: Receiver
+close_grip_and_trigger: Grip and trigger
+close_front_grip: Front grip
+close_magazine: The 40-round magazine
+close_sights_rear: Rear sight
+close_muzzle: Muzzle
+
+# steyr_tmp | smgs | Steyr TMP | 9x19 mm | 282 | 16,342 | weapons/smgs/steyr_tmp
+A Steyr TMP with its one-piece dark plastic body, moulded front grip and loaded 30-round magazine. The bolt, cocking handle, trigger, selector and catches move, and a suppressor and a long barrel sleeve are options.
+state_suppressed: With the suppressor
+state_with_sleeve: With the long barrel sleeve
+state_handle_back_left: Cocking handle back
+state_magazine_out: Magazine out
+close_receiver_left: Receiver
+close_front_grip: Front grip
+close_grip_and_trigger: Grip and trigger
+close_sight_line: Sights
+close_muzzle: Muzzle
+
+# tec_9 | smgs | Intratec TEC-9 | 9x19 mm | 317 | 17,158 | weapons/smgs/tec_9
+A full-size Intratec TEC-9 with its pierced barrel shroud, tubular receiver, black plastic lower half and loaded 32-round magazine.
+state_bolt_back_left: Bolt back
+state_magazine_out: Magazine out
+close_receiver_left: Receiver
+close_shroud_right: The pierced shroud
+close_port_bolt_back: The open port
+close_grip_and_trigger: Grip and trigger
+close_sight_line: Sights
+close_muzzle: Muzzle
+
+# ots_14_groza | rifles | OTs-14 Groza | 9x39 mm | 565 | 24,794 | weapons/rifles/ots_14_groza
+An OTs-14 Groza in 9x39 mm, a bullpup on an AK receiver, with its sights in the carry handle, an upright foregrip and a curved 20-round magazine. Its suppressor takes the place of the foregrip.
+state_suppressor_left: With the suppressor
+state_suppressor: With the suppressor, from the front
+state_bolt_back_lever_down: Bolt back
+state_magazine_dropping: Magazine coming out
+close_receiver_left: Receiver
+close_grip_and_trigger: Grip and trigger
+close_foregrip: Foregrip
+close_handguard: Handguard
+close_magazine: Magazine
+close_sights_from_behind: Sights
+close_muzzle: Muzzle
+
+# barrett_m82 | marksman | Barrett M82A1 | .50 BMG | 1448 | 31,132 | weapons/marksman/barrett_m82
+A Barrett M82A1 with the 29 inch fluted barrel, arrowhead muzzle brake and ten-round magazine, in worn dark grey. The barrel recoils into the receiver. The 10x scope comes off, and the rifle has folding iron sights underneath it.
+state_iron_sights_up: Without the scope, iron sights up
+state_no_scope_sights_down: Without the scope
+state_carry_handle_up: Carry handle up
+state_barrel_recoiled: Barrel recoiled
+state_bolt_back: Bolt back
+state_magazine_out_of_gun: Magazine out
+close_receiver_left: Receiver
+close_barrel_shroud: Barrel shroud
+close_grip_and_trigger: Grip and trigger
+close_magazine: Magazine
+close_muzzle: Muzzle brake
+
+# walther_wa2000 | marksman | Walther WA 2000 | 7.62x51 mm | 905 | 28,805 | weapons/marksman/walther_wa2000
+A first series Walther WA 2000, with its fluted barrel hung between two black rails and a dark walnut stock, cheek piece and fore-end. The butt adjusts, and the 3-9x scope comes off.
+state_no_scope: Without the scope
+state_butt_out_and_down: Butt out and down
+state_bolt_back: Bolt back
+state_magazine_dropping: Magazine coming out
+close_receiver_left: Receiver
+close_frame_and_barrel: The frame and barrel
+close_stock_walnut_left: Walnut stock
+close_cheek_piece: Cheek piece
+close_grip_and_trigger: Grip and trigger
+close_scope_mount: Scope mount
+close_muzzle: Flash hider
+
+# sr_25 | marksman | SR-25 (Mk 11 Mod 0) | 7.62x51 mm | 1002 | 29,742 | weapons/marksman/sr_25
+A Knight's Armament SR-25 as the Mk 11 Mod 0, with a railed fore-end, a plain 20 inch barrel, a fixed stock, a 20-round magazine and a 10x scope. The long suppressor slides on over the barrel. The length is without it.
+state_suppressed: With the suppressor
+state_without_scope_left: Without the scope
+state_sights_up: Without the scope, iron sights up
+state_suppressed_sights_up: Suppressor and iron sights
+state_handle_back_action_open: Action open
+state_magazine_out: Magazine out
+close_receiver_left: Receiver
+close_fore_end: Fore-end
+close_grip_and_trigger: Grip and trigger
+close_front_sight_up: Front sight up
+close_rear_sight_up: Rear sight up
+close_suppressor_joint: Where the suppressor meets the fore-end
+close_muzzle: Muzzle
+
+# hk21 | lmgs | HK21E | 7.62x51 mm | 1141 | 29,533 | weapons/lmgs/hk21
+An HK21E in black, built on the G3's parts, with its 560 mm barrel and a 100-round box under the feed. A belt of brass rounds runs up from the box into the left side.
+state_hanging_belt: With a loose belt
+state_box_off: Box and belt off
+state_no_ammunition: Empty box
+state_box_down: Box down
+state_feed_cover_open: Feed open
+state_barrel_swung_out: Barrel swung out
+state_barrel_drawn_back: Barrel drawn back
+state_bolt_back: Bolt back
+close_feed_left: The feed
+close_belt: The belt
+close_lower_left: Grip and selector
+close_barrel_handle: Barrel handle
+close_rear_sight: Rear sight
+close_muzzle: Muzzle
+
+# saiga_12 | shotguns | Saiga-12K | 12 gauge | 910 | 23,530 | weapons/shotguns/saiga_12
+A Saiga-12K in black enamelled steel, with a black plastic stock that folds to the left, low sights on the gas tube and an 8-round box magazine of red shells.
+state_stock_folded_left: Stock folded
+state_stock_folded_right: Stock folded, right side
+state_bolt_back: Bolt back
+state_magazine_out: Magazine out
+close_receiver_right: Receiver, right side
+close_receiver_left: Receiver, left side
+close_magazine: Magazine
+close_grip_and_trigger: Grip and trigger
+close_hinge_left: Stock hinge
+close_sight_picture: The sight picture
+close_muzzle: Muzzle
+
+# m203 | launchers | M203 | 40x46 mm grenade | 302 | 5,944 | weapons/attachments
+listed
+An M203 grenade launcher under an M4A1. The short 9 inch barrel goes on the M4A1 and the long 12 inch one on the M16A2 and M16A4. The barrel slides forward to load, and the leaf sight folds up. The length and triangles are for the launcher with its short barrel.
+state_m203_hero: On the M4A1
+state_m203_right_hero: On the M4A1, right side
+state_m203_left: Left side
+state_m203_right: Right side
+state_launcher_alone: The launcher and its sight
+state_launcher_alone_open: Open, with a grenade in it
+state_loading: Barrel forward to load
+state_grenade_alone: The grenade
+state_sight_up: Leaf sight up
+state_guard_open: Trigger guard open, for gloves
+m203_m16a2/state_m203_hero: On the M16A2
+m203_m16a4/state_m203_hero: On the M16A4
+close_launcher_left: The launcher
+close_leaf_up: The leaf sight
+
 # glock_17 | pistols | Glock 17 | 9x19 mm | 201 | 9,482 | weapons/pistols/glock_17
 A Glock 17 with its finger-grooved frame and 17-round magazine. The shared pistol suppressor is an option.
 state_suppressed: With the suppressor
@@ -458,9 +633,11 @@ state_torch: The M4A1 with the torch
 state_all: The M4A1 with sight, torch and suppressor
 state_window_magazine: With the windowed magazine
 state_cmag: With the C-Mag drum
+m203/state_m203_hero: The M4A1 with the M203 grenade launcher
 m16a4/hero: The M16A4
 m16a4/right_hero: The M16A4, right side
 m16a4/state_red_dot: The M16A4 with the red dot sight
+m203_m16a4/state_m203_hero: The M16A4 with the M203
 rear: From behind
 top: From above
 
@@ -550,8 +727,15 @@ only
 A stun grenade in a vented steel body, with its safety lever and pull ring.
 
 # smoke_nato | grenades | Smoke grenade | | | | weapons/grenades/smoke_nato
-only
-A green smoke canister with a violet lid and lettering.
+listed
+Green smoke canisters with the lid and lettering in the colour of the smoke: violet, red, green and yellow, and a white one in a light green can.
+screenshot: Violet
+smoke_colours/hero: All five
+smoke_colours/state_red: Red
+smoke_colours/state_green: Green
+smoke_colours/state_yellow: Yellow
+smoke_colours/state_white: White
+smoke_colours/close_lids: The lids
 
 # binoculars | equipment | Binoculars | | | | equipment/optics/binoculars
 only
@@ -572,6 +756,74 @@ A zipped green pouch with cables down its side, for an operative's electronics k
 # pouch_smoke | equipment | Smoke grenade pouch | | | | equipment/pouches/pouch_smoke
 only
 An open black pouch with a strap over the top, sized for the smoke grenade.
+
+# night_vision | equipment | Night vision goggles | | | 6,532 | equipment/optics/an_pvs7
+listed
+Night vision goggles in the style of the AN/PVS-7, with one lens in front and two eyepieces behind, on a bracket that clamps to the front of the PASGT helmet. They swing up above the brow when they are not wanted.
+state_helmet_down: On the helmet, down
+state_helmet_up: On the helmet, up
+state_goggles_front: From the front
+state_goggles_back: From behind
+state_glow_on: Switched on
+close_objective: Front lens
+close_eyepieces: Eyepieces
+close_hinge: Hinge
+close_switch: Switch
+
+# ballistic_shield | equipment | Ballistic shield | | | 3,984 | equipment/devices/ballistic_shield
+listed
+A black police entry shield for the left arm, gently curved, with a rubber edge and a thick laminated window in a bolted steel frame. Behind it are a handle, foam pads and a forearm strap. A white POLICE panel is an option.
+state_front: Front
+state_with_panel: With the POLICE panel
+state_back: Behind
+close_window_front: The window
+close_handle_and_strap: Handle and strap
+close_window_back: The window from behind
+
+# battering_ram | equipment | Battering ram | | 580 | 2,890 | equipment/devices/battering_ram
+A steel door ram for one person, in chipped red enamel with a scraped and dented striking plate. The front handle swings between two stops.
+state_handle_swung_forward: Handle forward
+state_handle_swung_back: Handle back
+state_plate_end: The business end
+close_striking_face: Striking plate
+close_front_handle: Front handle
+close_rear_handle: Rear handle
+
+# flexi_cuffs | equipment | Flexi-cuffs | | | 1,156 | equipment/devices/flexi_cuffs
+listed
+Throwaway nylon cuffs: two ridged black straps through one locking block. They come open, closed on the wrists, and folded under a rubber band for the pocket.
+hero: Open
+state_closed: Closed
+state_closed_from_the_wrists: Closed, from the wrists
+state_folded: Folded
+close_block: The locking block
+close_ridges: The ridges
+
+# combat_knife | equipment | Combat knife | | 302 | 3,742 | equipment/devices/combat_knife
+listed
+A fighting and utility knife of the 1940s pattern, with a dark clip-point blade, a stacked leather grip and a round steel pommel. Its brown leather sheath has a strap that opens so the knife can be drawn.
+state_knife_alone: The knife
+state_sheathed_front: In its sheath
+state_half_drawn: Half drawn
+state_sheath_alone: The sheath
+state_sheath_back: The sheath from behind
+close_clip: The point
+close_guard: Guard
+close_grip: Leather grip
+close_pommel: Pommel
+close_strap: Sheath strap
+
+# objective_bomb | equipment | Time bomb | | | 5,836 | equipment/devices/objective_bomb
+listed
+A film-prop time bomb for the defusal missions: a grey box in an open carry case, with a large red timer, three lamps, a key, five coloured wires and four taped parcels. Every wire has a cut version. It was invented for the game, and nothing about it works.
+hero: Armed
+left: From the front
+state_all_wires_cut: All wires cut
+state_one_wire_cut: One wire cut
+state_lid_shut: Lid shut
+close_timer_face: The timer
+close_wires: The wires
+close_lamps_and_key: Lamps and key
 
 # pasgt | armour | PASGT helmet | | | | armour/helmets/pasgt
 only
