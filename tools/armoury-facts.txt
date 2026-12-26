@@ -1,0 +1,919 @@
+Facts, history and options for the armoury page. tools/armoury.py reads this file beside armoury.txt.
+
+Each item starts with "# " and its id. Then come these lines, in any order, all of them optional:
+  Name: value        a row of the table about the real thing (Type, Country, In service and so on)
+  Article: title     the Wikipedia article to read next; the figures came from there unless noted
+  Fit: part | choice; choice (picture); choice (picture)
+                     a row of the table of what can be changed. The first choice is how the model comes.
+                     A picture is the name of one of the item's pictures in armoury.txt.
+Every other line is history; a blank line starts a new paragraph. Leave out any figure without a source.
+
+# rpg_7
+Type: Shoulder-fired rocket launcher
+Country: Soviet Union
+In service: 1961 to today
+Loading: Single rocket, from the front
+Weight: 6.3 kg, or 7 kg with the PGO-7 sight
+Length: 950 mm without a rocket
+Effective range: 330 m with the PG-7V
+Article: RPG-7
+Fit: Sight | Iron sights; PGO-7 optical sight (state_pgo7_sight)
+Fit: Rocket | PG-7V loaded; Empty tube (state_empty_tube)
+The Soviet Army received its first RPG-7s in 1961, one to a squad, in place of the smaller RPG-2. It is simple, cheap and hard to break, and those three things made it the most widely used weapon of its kind in the world.
+
+About forty countries use it and nine have made it. It is just as common with guerrilla forces as it is with armies, which is why it turns up in the hands of tangos.
+
+# beretta_92fs
+Type: Semi-automatic pistol
+Country: Italy
+In service: 1976 to today (the 92 series)
+Action: Short recoil, single and double action
+Magazine: 15 rounds
+Weight: 970 g
+Length: 217 mm
+Barrel: 125 mm
+Muzzle velocity: 381 m/s
+Effective range: 50 m
+Article: Beretta_92
+The Beretta 92 went on sale in the 1970s. In 1984 Beretta altered its 92SB to suit the American trials for a new service pistol, and on 14 January 1985 the result was chosen as the M9. It took over from the M1911A1, which had served since the 1920s.
+
+The slide is cut away along the top, so most of the barrel is in plain sight. That open top makes it one of the easiest pistols to recognise on film.
+
+# hk_g36
+Type: Assault rifle (carbine versions)
+Country: Germany
+In service: 1997 to today; the G36C from 2001
+Action: Gas-operated, rotating bolt
+Magazine: 30 rounds
+Length: G36K 860 mm, G36C 720 mm
+Barrel: G36K 318 mm, G36C 228 mm
+Rate of fire: 750 rounds a minute
+Article: Heckler_%26_Koch_G36
+Fit: Version | G36K; G36C (state_g36c)
+Fit: Stock | Out; Folded (state_stock_folded)
+Fit: Muzzle | Flash hider; Suppressor (state_suppressed)
+The German army took the G36 into service in 1997 to replace the heavy 7.62 mm G3. The short G36K appeared in the same year for special forces, and the smaller G36C followed in January 2001. Spain and British police are among the many others who bought it.
+
+In 2012 the rifle was found to lose accuracy when its barrel grew hot after long firing, and the army began the search for a replacement.
+
+# dragunov_svd
+Type: Semi-automatic marksman's rifle
+Country: Soviet Union
+In service: 1963 to today
+Action: Gas-operated, rotating bolt
+Magazine: 10 rounds
+Weight: 4.3 kg with its scope
+Length: 1225 mm
+Barrel: 620 mm
+Muzzle velocity: 830 m/s
+Effective range: 800 m
+Article: SVD_(rifle)
+Fit: Sight | PSO-1 scope; Iron sights alone (state_without_scope)
+When the Soviet infantry took up the AK they lost their reach, as its short cartridge was made for closer work. The SVD gave some of it back. Yevgeny Dragunov's rifle won a contest that ran from 1958 to 1963, against designs led by Simonov and Konstantinov.
+
+It was not meant for a lone sniper. It went to an ordinary soldier in the squad, who could then hit things that the rest could not.
+
+# m249_saw
+Type: Light machine gun
+Country: Belgium and the United States
+In service: 1984 to today
+Action: Gas-operated, open bolt
+Feed: 200-round belt in a box; also takes M16 magazines
+Weight: 7.5 kg empty
+Length: 1035 mm
+Barrel: 521 mm
+Rate of fire: 850 rounds a minute
+Muzzle velocity: 915 m/s
+Effective range: 800 m
+Article: M249_light_machine_gun
+Fit: Ammunition box | Fitted, with its belt; Taken off (state_box_out)
+Fit: Barrel | Fitted; Taken off (state_barrel_out)
+The M249 is the American version of FN's Minimi, a Belgian design. The United States chose it in 1982 because its squads had no gun that could keep up automatic fire, and it first went to war in Panama in 1989.
+
+The barrel comes off in seconds, so a hot one can be swapped for a cool one. If the belt runs out, the gun will also feed from a rifle magazine.
+
+# ak_47
+Type: Assault rifle
+Country: Soviet Union
+In service: 1949 to today
+Action: Gas-operated, rotating bolt
+Magazine: 30 rounds
+Weight: 3.47 kg without its magazine
+Length: 880 mm
+Barrel: 415 mm
+Rate of fire: 600 rounds a minute
+Muzzle velocity: 715 m/s
+Effective range: 350 m
+Article: AK-47
+Fit: Magazine | Ribbed steel, 30 rounds; Slab-sided steel, 30 rounds (state_slab_magazine)
+Mikhail Kalashnikov began work on the rifle in 1945 and the Soviet armed forces accepted it in 1949. The first ones had a receiver pressed from sheet steel, but too many were spoiled in the welding. From 1951 the factory cut the receiver from a solid block instead, which cost more and worked.
+
+The Type 3 modelled here is the last of those solid ones. The lighter AKM took over at the end of the 1950s.
+
+# sig_p226
+Type: Semi-automatic pistol
+Country: Switzerland and Germany
+In service: 1980s to today
+Action: Short recoil, single and double action
+Magazine: 15 rounds
+Weight: 964 g with its magazine
+Length: 196 mm
+Barrel: 112 mm
+Article: SIG_Sauer_P226
+Fit: Muzzle | Plain; Suppressor (state_suppressed)
+The P226 was made for the American pistol trials of 1984. Only two pistols finished those trials to the Army's satisfaction, this one and the Beretta, and the Beretta got the contract.
+
+It did well without it. The US Navy SEALs took up the P226 in the 1980s, and police forces and armies all over the world have bought it since.
+
+# ai_awp
+Type: Bolt-action sniper rifle
+Country: United Kingdom
+In service: 1988 to today
+Action: Bolt-action
+Magazine: 10 rounds
+Weight: 6.5 kg
+Length: 1180 mm
+Barrel: 660 mm
+Muzzle velocity: 850 m/s
+Effective range: 800 m
+Article: Accuracy_International_Arctic_Warfare
+Fit: Sight | 56 mm day scope; None, with a bare rail (state_without_scope)
+Fit: Cheek piece | Down; Raised (state_cheek_piece_raised)
+Accuracy International was started by the Olympic champion Malcolm Cooper with two gunsmiths, Dave Walls and Dave Caig, who had worked out their ideas in a small shed. The British Army bought their first rifle in the 1980s as the L96A1.
+
+Sweden then asked for one that would keep working in deep cold. The answer was the Arctic Warfare, which the Swedish Army accepted in 1991 as the Psg 90. The name stuck, wherever the rifle went.
+
+# pkm
+Type: General-purpose machine gun
+Country: Soviet Union
+In service: The PK from 1961, the PKM from 1969
+Action: Gas-operated, open bolt
+Feed: 100-round belt in a box
+Barrel: 605 mm
+Rate of fire: 600 to 800 rounds a minute
+Muzzle velocity: 825 m/s
+Effective range: 1000 m
+Article: PK_machine_gun
+Fit: Ammunition box | Fitted, with its belt; Taken off (state_box_out)
+Fit: Barrel | Fitted; Taken off (state_barrel_off)
+The army had all but settled on another gun, by Nikitin and Sokolov, when it grew tired of waiting for a fault to be put right and opened the contest again. Kalashnikov's team entered while still busy with the AKM and the RPK, and won.
+
+The PK arrived in 1961 and the improved PKM in 1969. It replaced two older machine guns, and it is still in front-line use.
+
+# sig_sg552
+Type: Assault rifle (carbine versions)
+Country: Switzerland
+In service: SG 552 made from 1998 to 2008
+Action: Gas-operated, rotating bolt
+Magazine: 30 rounds
+Length: SG 552 733 mm, SG 551 833 mm
+Barrel: SG 552 227 mm, SG 551 363.5 mm
+Rate of fire: About 700 rounds a minute (the SG 550)
+Article: SIG_SG_550
+Fit: Version | SG 552 Commando; SG 551 (state_sg551)
+Fit: Stock | Out; Folded (state_stock_folded)
+Fit: Muzzle | Flash hider; Suppressor (state_suppressed)
+Switzerland asked for a new army rifle in 1978 and announced its choice in 1983. That was the SG 550, and the shorter SG 551 was its carbine. It has been the standard Swiss rifle since 1990.
+
+The SG 552 Commando came out in July 1998 and is shorter again. It was replaced by the improved SG 553 in 2008.
+
+# colt_m1911a1
+Type: Semi-automatic pistol
+Country: United States
+In service: The M1911 from 1911, the M1911A1 from 1926
+Action: Short recoil, single action
+Magazine: 7 rounds
+Weight: 1.1 kg with an empty magazine
+Length: 216 mm
+Barrel: 127 mm
+Muzzle velocity: 253 m/s
+Effective range: 50 m
+Article: M1911_pistol
+John Browning's pistol was adopted by the US Army in March 1911, and the improved M1911A1 followed in 1926. It was the standard American service pistol until 1985, through two world wars, Korea and Vietnam.
+
+By the late 1970s the Army accepted that it was showing its age, and the Beretta took its place. Plenty of people never forgave the Beretta for that.
+
+# imi_galil
+Type: Assault rifle
+Country: Israel
+In service: 1972 to today
+Action: Gas-operated, rotating bolt
+Magazine: 35 rounds
+Weight: SAR 3.75 kg, ARM 4.35 kg
+Length: SAR 850 mm, or 614 mm folded
+Barrel: SAR 332 mm, ARM 460 mm
+Rate of fire: 650 rounds a minute
+Muzzle velocity: SAR 900 m/s, ARM 950 m/s
+Article: IWI_Galil
+Fit: Front end | SAR, short barrel; ARM, long barrel and wooden guard (state_arm_front)
+Fit: Stock | Out; Folded (state_stock_folded)
+Fit: Muzzle | Flash hider; Suppressor (state_suppressed)
+Israeli soldiers first got a close look at the AK-47 in 1962, when they captured eleven of them from Syrian forces. Yisrael Galili and Yakov Lior based their own rifle on the Finnish RK 62, itself a relative of the AK, and it won the army's tests.
+
+The ARM has a bottle opener built in. Reservists had been opening bottles on the lips of their Uzi magazines, which ruined the magazines, and somebody sensible designed the problem away.
+
+# m21_sws
+Type: Semi-automatic sniper rifle
+Country: United States
+In service: XM21 from 1969, M21 from 1972
+Action: Gas-operated, rotating bolt
+Magazine: 20 rounds
+Weight: 5.27 kg
+Length: 1118 mm
+Barrel: 560 mm
+Muzzle velocity: 853 m/s
+Effective range: 900 m with its scope
+Article: M21_Sniper_Weapon_System
+Fit: Sight | 3-9x scope; Iron sights alone, which makes it an M14 (state_plain_m14_left)
+Fit: Finish | Walnut; Green painted wood (state_od_hero); Snow camouflage (state_snow_hero)
+Fit: Muzzle | Flash hider; Silencer (state_walnut_silenced_left)
+The Army went into Vietnam without a sniper rifle of its own. Rock Island Arsenal took 1,435 of the most accurate M14s, fitted each with a 3-9x scope and a chosen walnut stock, and sent them out from 1969 as the XM21. It became the M21 in 1972, with a glass fibre stock.
+
+It stayed the Army's main sniper rifle until the M24 replaced it in 1988. Some were brought back for Iraq.
+
+# cz_75
+Type: Semi-automatic pistol
+Country: Czechoslovakia
+In service: 1976 to today
+Action: Short recoil, single and double action
+Magazine: 16 rounds
+Weight: 1.12 kg
+Length: 206 mm
+Barrel: 120 mm
+Article: CZ_75
+František Koucký had just retired when the factory asked him to design a new 9 mm pistol in 1969. It was meant for export, since Czechoslovakia's own forces used Soviet cartridges, yet his patents were kept secret and the factory was forbidden to file any abroad.
+
+So the rest of the world helped itself, and copies appeared in several countries. The original is still the most common pistol in the Czech Republic.
+
+# m16a2
+Type: Assault rifle
+Country: United States
+In service: Marines from 1983, Army from 1986
+Action: Gas-operated, rotating bolt
+Magazine: 30 rounds
+Weight: 3.4 kg without its magazine
+Length: 1007 mm
+Barrel: 508 mm
+Rate of fire: 700 to 900 rounds a minute, in bursts of three
+Effective range: 550 m
+Article: M16_rifle
+Fit: Magazine | 30 rounds; 30 rounds with a window (state_window_magazine); C-Mag drum, 100 rounds (state_cmag)
+Fit: Muzzle | Flash hider; Suppressor (state_suppressor)
+The M16 went to Vietnam in the 1960s and became the standard American rifle in 1969. The M16A2 was the Marines' idea of how to improve it: a heavier barrel, a rear sight that adjusts properly, a round handguard and a stronger stock.
+
+It also fires three rounds at a time instead of emptying the magazine. The Marines adopted it in 1983 and the Army in 1986, which makes it the American rifle of the Gulf War.
+
+# vz_58
+Type: Assault rifle
+Country: Czechoslovakia
+In service: 1959 to today
+Action: Gas-operated, locking piece
+Magazine: 30 rounds
+Weight: 2.91 kg
+Length: 845 mm, or 636 mm with the V's stock folded
+Barrel: 390 mm
+Rate of fire: 800 rounds a minute
+Muzzle velocity: 705 m/s
+Article: Vz._58
+Fit: Stock | Fixed (the P); Folding metal (state_v_stock); Folding metal, folded (state_v_stock_folded)
+Fit: Muzzle | Plain nut; Suppressor (state_suppressed)
+It looks like an AK and fires the same cartridge, and that is where the likeness ends. Inside is a different action altogether, and an AK magazine will not fit.
+
+Jiří Čermák's team began work in Brno in 1956 and the army took the rifle on at the end of the decade. About 920,000 had been made by 1982.
+
+# rpk
+Type: Light machine gun
+Country: Soviet Union
+In service: 1960s to today
+Action: Gas-operated, rotating bolt
+Magazine: 40 rounds, or a 75-round drum
+Weight: 4.8 kg
+Length: 1040 mm
+Barrel: 590 mm
+Rate of fire: 600 rounds a minute
+Muzzle velocity: 745 m/s
+Article: RPK
+Fit: Magazine | 40 rounds; Drum, 75 rounds (state_drum)
+The RPK is an AKM grown up: a longer and heavier barrel, a thicker receiver, and a stock shaped to be held with the left hand. Kalashnikov designed the two side by side so that a squad could share its parts, its magazines and its training.
+
+It took over from the belt-fed RPD. The barrel does not come off, so its gunner has to fire in short bursts and let it cool.
+
+# hk_mk23
+Type: Semi-automatic pistol
+Country: Germany
+In service: 1996 to today
+Action: Short recoil, single and double action
+Magazine: 12 rounds
+Weight: 1.2 kg empty
+Length: 245 mm, or 421 mm with its issued suppressor
+Barrel: 149 mm
+Effective range: 50 m
+Article: Heckler_%26_Koch_Mark_23
+Fit: Muzzle | Threaded barrel; Suppressor (state_suppressed)
+Most pistols are a last resort. In 1991 US Special Operations Command asked for one to attack with: a .45 that took a suppressor and could be relied on as a main weapon. Heckler & Koch beat Colt to it, and deliveries began in May 1996.
+
+It is a very large pistol. With its suppressor on it is over 40 centimetres long.
+
+# l85a1
+Type: Bullpup assault rifle
+Country: United Kingdom
+In service: 1985 to the early 2000s, when it became the A2
+Action: Gas-operated, rotating bolt
+Magazine: 30 rounds
+Length: 785 mm
+Barrel: 518 mm
+Rate of fire: 610 to 775 rounds a minute
+Effective range: 400 m
+Article: SA80
+Fit: Sight | Carry handle and front sight; SUSAT (state_susat)
+SA80 stands for Small Arms for the 1980s. The L85A1 was accepted in 1985 to replace the long L1A1, and with the magazine behind the trigger it packs a full-length barrel into a short rifle. It came from Enfield, the last of a long line before the factory closed in 1988.
+
+The A1 earned a poor name for reliability. Heckler & Koch rebuilt the rifles as the A2 in the early 2000s, and those are a different story.
+
+# m24_sws
+Type: Bolt-action sniper rifle
+Country: United States
+In service: 1988 to today
+Action: Bolt-action
+Magazine: 5 rounds, inside the rifle
+Weight: 5.4 kg without its scope
+Length: 1092 mm
+Barrel: 610 mm
+Muzzle velocity: 786 m/s
+Effective range: 800 m
+Article: M24_Sniper_Weapon_System
+Fit: Sight | Fixed 10x scope; None (state_without_scope)
+Fit: Butt pad | In; Drawn out (state_butt_pad_out)
+The M24 is the Remington 700, a hunting rifle, made to the US Army's order. It replaced the M21 in 1988 and gave Army snipers a bolt action again.
+
+The Army left room for a change of mind by asking for the long version of the action. Years later it paid off, when the rifles were converted to a more powerful cartridge as the M2010. The last one was done in April 2014.
+
+# zastava_m70
+Type: Assault rifle
+Country: Yugoslavia
+In service: 1970 to today (the M70 family)
+Action: Gas-operated, rotating bolt
+Magazine: 30 rounds
+Weight: 3.7 kg
+Length: 890 mm
+Barrel: 415 mm
+Rate of fire: 600 to 650 rounds a minute
+Muzzle velocity: 720 m/s
+Effective range: 350 m
+Article: Zastava_M70_assault_rifle
+Fit: Stock | Out; Folded under (state_stock_folded_left)
+Fit: Grenade sight | Down; Raised (state_grenade_sight_up)
+Yugoslavia stayed out of the Warsaw Pact, so nobody was going to send it the drawings for the AK. Zastava took some apart and worked it out for themselves.
+
+They made the receiver thicker, so that the rifle could launch grenades from its muzzle; the sight for them folds up from the gas block and shuts off the gas as it rises. The M70 armed the Yugoslav army from 1970, and then most sides of the wars that followed its break-up.
+
+# browning_hp
+Type: Semi-automatic pistol
+Country: Belgium
+In service: 1935 to today; the Mark III from 1989
+Action: Short recoil, single action
+Magazine: 13 rounds
+Weight: 915 g
+Length: 199 mm
+Barrel: 118 mm
+Muzzle velocity: 335 m/s
+Effective range: 50 m
+Article: Browning_Hi-Power
+John Browning started it and died in 1926 with the work unfinished. Dieudonné Saive completed it at FN in Belgium, and it went on sale in 1935. The name is about the magazine: thirteen rounds was nearly twice what other pistols held.
+
+British airborne troops and the SAS both liked it. The Mark III of 1989 has better sights and a firing pin safety, and FN stopped making it in 2018.
+
+# as_val
+Type: Silenced assault rifle
+Country: Soviet Union
+In service: 1987 to today
+Action: Gas-operated, rotating bolt
+Magazine: 20 rounds
+Weight: 2.5 kg empty
+Length: 875 mm, or 650 mm folded
+Barrel: 200 mm, inside the suppressor
+Rate of fire: 800 to 900 rounds a minute
+Effective range: 400 m by day, 300 m by night
+Article: AS_Val
+Fit: Sight | Iron sights; PSO-1 scope (state_scope_hero)
+Fit: Stock | Out; Folded (state_stock_folded_hero)
+Soviet special forces had been making do with ordinary weapons with silencers added. The AS Val and its sister, the VSS, were designed around the silencer from the start, with a heavy 9x39 mm bullet that flies below the speed of sound.
+
+Both were adopted in 1987 and used in Chechnya in the 1990s. Few people in the West knew much about them until 2008.
+
+# vss_vintorez
+Type: Silenced sniper rifle
+Country: Soviet Union
+In service: 1987 to today
+Action: Gas-operated, rotating bolt
+Magazine: 10 rounds
+Weight: 2.6 kg, or 3.4 kg with its scope
+Length: 894 mm
+Barrel: 200 mm, inside the suppressor
+Rate of fire: 800 to 900 rounds a minute
+Effective range: 400 m by day, 300 m by night
+Article: VSS_Vintorez
+Fit: Sight | PSO-1 scope; Iron sights alone (state_iron_sights_hero)
+Work on the Vintorez began in 1983. The brief was a quiet rifle for undercover units that could still get through body armour at 400 metres. The AS Val followed from the same design with a folding stock.
+
+It was issued in a briefcase, with a day scope, a night sight and two magazines packed around it.
+
+# beretta_ar70
+Type: Assault rifle
+Country: Italy
+In service: 1990 to today
+Action: Gas-operated
+Magazine: 30 rounds
+Weight: 3.99 kg
+Length: 998 mm
+Barrel: 450 mm
+Rate of fire: 650 rounds a minute
+Muzzle velocity: 950 m/s
+Effective range: 500 m
+Article: Beretta_AR70/90
+Fit: Stock | Fixed; Skeleton, from the SC70/90 (state_skeleton); Skeleton, folded (state_folded_right_hero)
+Italy wanted a new rifle in the 1980s that took the same magazines as its allies'. Beretta reworked its older AR70/223 and had the first ones running in 1985.
+
+The trials at Terni in 1988 and 1989 set it against a Heckler & Koch G41 made by Franchi and a copy of the Galil made by Bernardelli. The Beretta won, and it has armed the Italian army since 1990.
+
+# tokarev_tt33
+Type: Semi-automatic pistol
+Country: Soviet Union
+In service: 1930s to today
+Action: Short recoil, single action
+Magazine: 8 rounds
+Weight: 854 g
+Length: 195 mm
+Barrel: 116 mm
+Muzzle velocity: 420 m/s
+Effective range: 50 m
+Article: TT_pistol
+Fedor Tokarev borrowed the locking system of Browning's M1911, simplified what he could, and gave the Red Army a pistol to replace its old revolvers. About 1.7 million were made there up to 1954, with more in China, Poland and Yugoslavia.
+
+There is no safety catch. The usual advice is to carry it with the chamber empty, and the lack of a safety was one of the reasons the Makarov took over.
+
+# ak_103
+Type: Assault rifle
+Country: Russia
+In service: 2001 to today; made from 1994
+Action: Gas-operated, rotating bolt
+Magazine: 30 rounds
+Weight: 3.6 kg empty
+Length: 943 mm, or 705 mm folded
+Barrel: 415 mm
+Rate of fire: 600 rounds a minute
+Muzzle velocity: 715 m/s
+Effective range: 500 m
+Article: AK-103
+Fit: Stock | Out; Folded (state_stock_folded_left)
+By the 1990s Russia's own army had moved to a smaller cartridge, but much of the world still had stores full of the old 7.62 mm one. The AK-103 is a modern AK-74M made to fire it, with plastic where the wood used to be.
+
+It has sold mainly abroad, and Ethiopia makes its own.
+
+# fn_five_seven
+Type: Semi-automatic pistol
+Country: Belgium
+In service: 1998 to today
+Action: Delayed blowback
+Magazine: 20 rounds
+Weight: 610 g empty
+Length: 208 mm
+Barrel: 122 mm
+Effective range: 50 m
+Article: FN_Five-seven
+FN made the Five-seveN to go with its P90, so that both could fire the same small, fast 5.7 mm cartridge. It came out in 1998, and at first was sold only to armies and police. Forces in more than forty countries have it now, the US Secret Service among them.
+
+The odd capitals are deliberate: they spell out FN.
+
+# mac_10
+Type: Submachine gun
+Country: United States
+In service: 1970 to today; made from 1970 to 1973
+Action: Blowback, open bolt
+Magazine: 30 rounds
+Weight: 2.84 kg empty
+Length: 295 mm, or 548 mm with the stock out
+Barrel: 146 mm
+Rate of fire: 1,090 rounds a minute
+Muzzle velocity: 280 m/s
+Effective range: 50 m
+Article: MAC-10
+Fit: Stock | In; Out (state_stock_out)
+Fit: Muzzle | Plain; Suppressor (state_suppressor_stock_in)
+Gordon Ingram designed it in 1964. It is small enough to hide under a coat and empties its magazine in under two seconds, and a police weapons researcher called it "fit only for combat in a phone booth".
+
+The suppressor was the selling point, as it tames the noise and gives the other hand something to hold. American limits on exporting suppressors lost the maker its orders in the 1970s, and that helped to finish the company.
+
+# sawn_off
+Type: Double-barrelled shotgun, cut down
+Country: Soviet Union and Russia
+In service: Made from 1986
+Action: Break-action, two triggers
+Loading: Two shells
+Barrel: 720 to 725 mm before the hacksaw, 305 mm after
+Article: IZh-43
+Fit: Shells | Two loaded; Drawn out (state_shells_out); Empty (state_open_empty)
+The IZh-43 is an honest hunting gun by A. N. Kalinin, made in Izhevsk since 1986 and sold abroad under the Baikal name. One version won a gold medal at the Leipzig Trade Fair in its first year.
+
+This one has fallen in with bad company. Somebody has taken a saw to both ends, so it is short, badly balanced and of little use past the far side of a room.
+
+# colt_733
+Type: Assault rifle (short carbine)
+Country: United States
+Action: Gas-operated, rotating bolt
+Magazine: 30 rounds
+Barrel: 292 mm
+Article: CAR-15
+Fit: Stock | Out; In (state_stock_in)
+Fit: Magazine | 30 rounds; 30 rounds with a window (state_window_magazine); C-Mag drum, 100 rounds (state_cmag)
+Fit: Muzzle | Flash hider; Suppressor (state_suppressor)
+Colt had been shortening the M16 since the 1960s, and the Model 733 is the M16A2's turn. Early ones were put together from whatever parts were on the shelf, so no two batches quite match: some have the old rear sight, as this one does, and some the new.
+
+A barrel of 11.5 inches makes it handy indoors and very loud, with a large flash. Marine Force Reconnaissance sometimes carried them in place of a pistol.
+
+# glock_17
+Type: Semi-automatic pistol
+Country: Austria
+In service: 1982 to today; finger grooves from 1998
+Action: Short recoil, striker-fired
+Magazine: 17 rounds
+Article: Glock
+Fit: Muzzle | Plain; Suppressor (state_suppressed)
+In 1980 the Austrian army went looking for something to replace its wartime Walthers. Gaston Glock had never designed a gun, but he knew a great deal about plastics, and his pistol won the trials in early 1982.
+
+People were wary of a "plastic" gun at first. Norway and Sweden adopted it in the 1980s, then most of the police forces in the United States, and nearly every maker has a plastic-framed pistol now. The finger grooves mark this one as the third generation, from 1998.
+
+# hk_usp
+Type: Semi-automatic pistol
+Country: Germany
+In service: 1993 to today
+Action: Short recoil, single and double action
+Magazine: 13 rounds
+Weight: 748 g without its magazine
+Length: 194 mm
+Barrel: 108 mm
+Effective range: 50 m
+Article: Heckler_%26_Koch_USP
+Fit: Muzzle | Plain; Suppressor (state_suppressed)
+Heckler & Koch started on the USP in 1989 and built it around the .40 S&W cartridge, which was new and popular in America. That version came first, in January 1993, with the 9 mm and .45 after it.
+
+The German army took the 9 mm as its P8 in 1994. The prototypes were tested beside the pistol that became the Mark 23, and the family likeness is plain.
+
+# makarov_pm
+Type: Semi-automatic pistol
+Country: Soviet Union
+In service: 1951 to today
+Action: Blowback, single and double action
+Magazine: 8 rounds
+Weight: 730 g
+Length: 161.5 mm
+Barrel: 93.5 mm
+Muzzle velocity: 315 m/s
+Effective range: 50 m
+Article: Makarov_pistol
+Nikolay Makarov was a newly qualified engineer when he entered the contest to replace the Tokarev. In the tests of April 1948 his pistol had about a twentieth of the stoppages of its rivals, and it was adopted in December 1951.
+
+Its 9x18 mm cartridge is mild enough that the barrel can be fixed to the frame, which keeps the pistol simple. Russia named a replacement in 2003, and the Makarov has taken little notice.
+
+# hk_mp5
+Type: Submachine gun
+Country: West Germany
+In service: 1966 to today
+Action: Roller-delayed blowback, closed bolt
+Magazine: 30 rounds
+Weight: 2.54 kg
+Length: 680 mm; the MP5K is 325 mm
+Barrel: 225 mm; SD 146 mm, K 115 mm
+Rate of fire: 800 rounds a minute; the K 900
+Muzzle velocity: 400 m/s
+Effective range: 200 m
+Article: Heckler_%26_Koch_MP5
+Fit: Version | MP5; MP5SD, silenced (state_sd); MP5K, short (state_k); MP5K with a folding stock (state_pdw)
+Fit: Stock | Fixed; Sliding (state_sliding_stock)
+Fit: Handguard | Slim; With a torch (state_torch)
+Fit: Sight | Iron sights; Red dot (state_red_dot); CCO (state_cco)
+Fit: Magazine | 30 rounds; 30 rounds with a window (state_window_magazine); C-Mag drum, 100 rounds (state_cmag)
+Fit: Muzzle | Plain; Suppressor (state_suppressed)
+The MP5 is a G3 rifle scaled down to fire a pistol cartridge. It fires from a closed bolt, so it is far more accurate than most submachine guns. German border police took it on in 1966.
+
+Then on 5 May 1980 the SAS went into the Iranian Embassy in London with MP5s, in front of the television cameras. After that every counter-terrorist team wanted one. The silenced SD had arrived in 1974 and the tiny K in 1976.
+
+# hk_ump
+Type: Submachine gun
+Country: Germany
+In service: 2000 to today
+Action: Blowback, closed bolt
+Magazine: 25 rounds
+Weight: 2.5 kg without its magazine
+Length: 690 mm, or 450 mm folded
+Barrel: 200 mm
+Rate of fire: 600 to 700 rounds a minute
+Muzzle velocity: 260 m/s
+Effective range: 65 m
+Article: Heckler_%26_Koch_UMP
+Fit: Sight | Iron sights; Red dot (state_red_dot)
+Fit: Handguard | Plain; Rails and foregrip (state_foregrip)
+Fit: Muzzle | Plain; Suppressor (state_suppressed)
+The UMP was designed in the 1990s as a lighter and cheaper MP5, with plastic wherever plastic would do. It drops the MP5's rollers for a plain blowback action, and it can be changed between three calibres with a new barrel, bolt and magazine.
+
+This is the .45 version. The idea was to hit harder than a 9 mm for those who found the MP5 too gentle, and since a .45 bullet is slow to begin with, it suits a suppressor well.
+
+# imi_uzi
+Type: Submachine gun
+Country: Israel
+In service: 1954 to today
+Action: Blowback, open bolt
+Magazine: 32 rounds
+Weight: 3.5 kg
+Length: 640 mm, or 470 mm folded
+Barrel: 260 mm
+Rate of fire: 600 rounds a minute
+Muzzle velocity: 400 m/s
+Effective range: 200 m
+Article: Uzi
+Fit: Stock | Folded; Out (state_stock_out)
+Uziel Gal, an Israeli army officer, designed it after the war of 1948. The magazine goes in the grip and the bolt wraps round the barrel, which keeps it short and well balanced. The army chose it in 1951 because it was simple and cheap.
+
+It was sold to more than ninety countries. The folding metal stock came in 1956, and Israel announced the Uzi's retirement in December 2003.
+
+# fn_p90
+Type: Personal defence weapon
+Country: Belgium
+In service: 1990 to today
+Action: Blowback, closed bolt
+Magazine: 50 rounds
+Weight: 2.6 kg
+Length: 505 mm
+Barrel: 264 mm
+Rate of fire: 850 to 1,100 rounds a minute
+Muzzle velocity: 715 m/s
+Effective range: 200 m
+Article: FN_P90
+NATO wanted something better than a 9 mm for drivers, gun crews and others who carry a rifle only because they have to. FN answered with a new cartridge and this, developed between 1986 and 1990.
+
+The magazine lies flat along the top and turns each round through a right angle on its way in, and the empty cases drop out underneath. Peruvian special forces carried suppressed P90s when they freed the hostages in the Japanese ambassador's house in Lima in 1997.
+
+# skorpion_vz61
+Type: Machine pistol
+Country: Czechoslovakia
+In service: 1961 to today
+Action: Blowback, closed bolt
+Magazine: 20 rounds
+Weight: 1.3 kg
+Length: 517 mm, or 270 mm folded
+Barrel: 115 mm
+Rate of fire: 850 rounds a minute
+Muzzle velocity: 320 m/s
+Effective range: 50 to 150 m
+Article: Škorpion
+Fit: Stock | Folded; Out (vz61_open/hero)
+Miroslav Rybář designed it for the security services, and the army gave it to drivers and others with no room for a rifle. A weight and spring in the grip slow it down, from about 1,000 rounds a minute to a more useful 850.
+
+It is hardly bigger than a pistol, which suited others too. The Red Brigades murdered the Italian politician Aldo Moro with one in 1978.
+
+# m16_family
+Type: Assault rifles
+Country: United States
+In service: The M4 from 1994, the M16A4 from 1997
+Action: Gas-operated, rotating bolt
+Magazine: 30 rounds
+Weight: M4 2.92 kg, M16A4 3.4 kg, both empty
+Length: M4 838 mm, or 756 mm with the stock in; M16A4 1000 mm
+Barrel: M4 368 mm, M16A4 508 mm
+Rate of fire: M4 700 to 970 rounds a minute, M16A4 800
+Muzzle velocity: M4 880 m/s
+Effective range: M4 500 m, M16A4 550 m
+Article: M4_carbine
+Fit: Version | M4A1; M16A4 (m16a4/hero)
+Fit: Sight | Carry handle; Red dot on the handle (state_red_dot)
+Fit: Magazine | 30 rounds; 30 rounds with a window (state_window_magazine); C-Mag drum, 100 rounds (state_cmag)
+Fit: Handguard | Plain; With a torch (state_torch)
+Fit: Muzzle | Flash hider; Suppressor (state_suppressed)
+In 1982 the government asked Colt for a short version of the M16A2, and it entered service in 1994 as the M4. About four parts in five are the same as the rifle's. The M4A1 swaps the three-round burst for full automatic, which is why special forces chose it.
+
+The M16A4, adopted in 1997, is the full-length rifle with a rail on top where the fixed carry handle used to be. From then on the sight was a matter of taste.
+
+# ak_family
+Type: Assault rifles
+Country: Soviet Union
+In service: AKM from 1959, AK-74 from 1974, AKS-74U from 1979
+Action: Gas-operated, rotating bolt
+Magazine: 30 rounds
+Weight: AKM 3.3 kg, AK-74 3.07 kg, AKS-74U 2.7 kg
+Length: AKM 880 mm, AK-74 943 mm, AKS-74U 730 mm or 490 mm folded
+Barrel: AKM and AK-74 415 mm, AKS-74U 206.5 mm
+Rate of fire: AKM 600 rounds a minute, AK-74 650, AKS-74U 700
+Muzzle velocity: AKM 715 m/s, AK-74 880 to 900 m/s, AKS-74U 735 m/s
+Effective range: AKM 300 m, AK-74 500 m, AKS-74U 300 to 400 m
+Article: AKM
+Fit: Version | AKM; AK-74 (state_ak74); AKS-74U (state_aks74u)
+Fit: AKM magazine | Ribbed steel; Slab-sided steel (state_mag_slab); Waffle pattern (state_mag_waffle); Orange plastic (state_mag_ag4)
+Fit: AK-74 magazine | Plum (state_ak74); Orange (state_ak74_bakelite); Black (state_ak74_black)
+The AKM of 1959 is the one most people picture when they hear "AK-47". Its receiver is pressed from sheet steel, which took about a kilogram off the weight and made it quick to produce. More than ten million were built.
+
+The AK-74 followed in 1974 with a smaller, faster cartridge, and was first used in Afghanistan. The stubby AKS-74U was chosen in 1977 for vehicle and helicopter crews and special forces, who needed more than a submachine gun in the same space.
+
+# fn_fal
+Type: Battle rifle
+Country: Belgium
+In service: 1953 to today
+Action: Gas-operated, tilting breechblock
+Magazine: 20 rounds
+Weight: 4.25 kg
+Length: 1090 mm
+Barrel: 533 mm
+Rate of fire: 650 to 700 rounds a minute
+Muzzle velocity: 840 m/s
+Article: FN_FAL
+Fit: Stock | Fixed; Folding (state_folding_stock)
+Fit: Carry handle | None; Fitted (state_carry_handle)
+Dieudonné Saive, who finished the Browning Hi-Power, designed the FAL as well. More than ninety countries used it, and so many of them were on the same side in the Cold War that it was called "the right arm of the free world". About seven million were made.
+
+In the Falklands in 1982 both sides carried it. The British called theirs the L1A1.
+
+# hk_g3
+Type: Battle rifle
+Country: West Germany
+In service: 1959 to today
+Action: Roller-delayed blowback
+Magazine: 20 rounds
+Weight: G3A3 4.38 kg, G3A4 4.7 kg
+Length: 1025 mm
+Barrel: 450 mm
+Rate of fire: 500 to 600 rounds a minute
+Muzzle velocity: 800 m/s
+Article: Heckler_%26_Koch_G3
+Fit: Stock | Fixed (the G3A3); Sliding (state_sliding_stock)
+Fit: Sight | Iron sights; 4x24 scope (state_scope)
+Fit: Muzzle | Flash hider; Suppressor (state_suppressed)
+The G3 grew out of work that German engineers did in Spain after the war, for the Spanish firm CETME. West Germany adopted it in 1959 and kept it until the G36 arrived in the 1990s. More than 7.8 million were made, and it went to over seventy countries.
+
+It is also the parent of much else in this armoury. The MP5, the HK33 and the PSG1 all use its roller-delayed action.
+
+# hk_33
+Type: Assault rifle
+Country: West Germany
+In service: 1968 to today
+Action: Roller-delayed blowback
+Magazine: 25 rounds
+Weight: 3.65 kg
+Length: 920 mm
+Barrel: 390 mm
+Rate of fire: 750 rounds a minute
+Muzzle velocity: 950 m/s
+Article: Heckler_%26_Koch_HK33
+Fit: Muzzle | Flash hider; Suppressor (state_suppressed)
+The HK33 is the G3 made smaller, for the 5.56 mm cartridge that the Americans had brought in. It was aimed at export and did respectably, though it never sold as the G3 did.
+
+Brazil's air force, Thailand and Malaysia all adopted it, and Turkey made it under licence.
+
+# famas
+Type: Bullpup assault rifle
+Country: France
+In service: 1978 to today
+Action: Lever-delayed blowback
+Magazine: 25 rounds
+Weight: 3.61 kg
+Length: 757 mm
+Barrel: 488 mm
+Rate of fire: 900 to 1,100 rounds a minute
+Muzzle velocity: 930 m/s
+Effective range: 300 m
+Article: FAMAS
+Fit: Sight | Iron sights; Red dot (state_red_dot)
+Fit: Trigger guard | F1; G2 (state_g2_guard)
+Fit: Muzzle | Flash hider; Suppressor (state_suppressed)
+General Paul Tellié began the project in 1967 and the first prototype was ready in 1971. French soldiers have carried it since the end of the 1970s, and call it le clairon, the bugle, for its shape. About 400,000 were made.
+
+It puts the magazine behind the grip and fires very quickly. The HK416 began to replace it in 2017.
+
+# steyr_aug
+Type: Bullpup assault rifle
+Country: Austria
+In service: 1978 to today
+Action: Gas-operated, rotating bolt
+Magazine: 30 rounds
+Weight: 3.6 kg
+Length: 790 mm
+Barrel: 508 mm
+Rate of fire: 680 to 750 rounds a minute
+Muzzle velocity: 970 m/s
+Effective range: 300 m
+Article: Steyr_AUG
+Fit: Muzzle | Flash hider; Suppressor (state_suppressed)
+The name is short for Armee-Universal-Gewehr, the army universal rifle. Austria adopted it in 1977 to replace its version of the FN FAL, and it looked like something from the next century.
+
+A 1.5x scope is built into the top of the receiver, with plain sights above it in case it breaks. The barrel comes off without tools, so one rifle can be a carbine in the morning and full length by the afternoon.
+
+# hk_psg1
+Type: Semi-automatic sniper rifle
+Country: West Germany
+In service: 1972 to today
+Action: Roller-delayed blowback
+Magazine: 20 rounds
+Weight: 7.2 kg
+Length: 1230 mm
+Barrel: 650 mm
+Muzzle velocity: 868 m/s
+Effective range: 1000 m
+Article: Heckler_%26_Koch_PSG1
+The PSG1 is said to have come out of the attack on the 1972 Olympics in Munich, when the police had nobody equipped to stop the gunmen without hitting the hostages. Heckler & Koch were asked for a rifle that was both very accurate and quick to fire again.
+
+They started with the G3 and refined it until it was more accurate than a self-loading rifle had any right to be. There is even a device to close the bolt quietly.
+
+# remington_870
+Type: Pump-action shotgun
+Country: United States
+In service: 1950 to today
+Action: Pump-action
+Magazine: Tube under the barrel
+Weight: 3.2 to 3.6 kg
+Article: Remington_Model_870
+Remington brought out the 870 in 1950 because its last pump-action had cost too much to make. It turned out to be the best-selling shotgun ever: two million by 1973, seven million by 1996, and the ten millionth on 13 April 2009.
+
+American police have carried it for decades (the California Highway Patrol since 1965). The military calls it the M870.
+
+# franchi_spas12
+Type: Combat shotgun
+Country: Italy
+In service: Made from 1979 to 2000
+Action: Gas-operated or pump-action, at the push of a button
+Magazine: 8 rounds, in a tube under the barrel
+Weight: 4.4 kg
+Length: 1041 mm, or 820 mm folded
+Article: Franchi_SPAS-12
+Fit: Stock | Folding, with its hook; Fixed (state_fixed_stock)
+SPAS first stood for Special Purpose Automatic Shotgun. In 1990 Franchi changed the first word to Sporting, to go on selling it in the United States, and nobody was convinced.
+
+It normally loads itself, and it switches to pump-action for weak cartridges such as tear gas that would not work the mechanism. It is heavy and complicated, and it has probably been in more films than police stations.
+
+# benelli_m4
+Type: Semi-automatic shotgun
+Country: Italy
+In service: 1999 to today
+Action: Gas-operated, rotating bolt
+Magazine: 7 rounds, in a tube under the barrel
+Weight: 3.82 kg
+Length: 1010 mm, or 889 mm with the stock in
+Barrel: 470 mm
+Muzzle velocity: 408 m/s
+Effective range: 50 m
+Article: Benelli_M4
+Fit: Stock | Sliding; Fixed (state_fixed_stock)
+Fit: Sight | Ghost ring; Red dot (state_red_dot)
+In May 1998 the US military asked for a new self-loading shotgun. Benelli sent five in August, and by early 1999 they had won. The Marines got the first 20,000.
+
+It was called the XM1014 while it was on trial. The X was dropped when it was adopted, although the name with the X is the one that players remember.
+
+# frag_nato
+Type: Fragmentation hand grenade
+Country: United States
+In service: 1968 to today (the M67)
+Weight: 400 g
+Size: 90 mm tall, 64 mm across
+Article: M67_grenade
+This follows the M67, which was designed in the late 1950s and has been the standard American fragmentation grenade since 1968. It took over from a line that goes back to the "pineapple" of the world wars, and being round, it rolls and throws like a ball.
+
+Canada uses it as the C13.
+
+# frag_warsaw
+Type: Fragmentation hand grenade
+Country: Soviet Union
+In service: 1954 to today (the RGD-5)
+Weight: 310 g
+Size: 117 mm tall, 58 mm across
+Article: RGD-5
+This follows the RGD-5, which the Soviet Army has used since 1954. It is light and egg-shaped, with a smooth green body and one ridge where the two halves meet.
+
+It was exported widely, and it is still common across the Middle East and the old Soviet bloc.
+
+# flashbang
+Type: Stun grenade
+In service: 1970s to today
+Article: Stun_grenade
+Stun grenades began as a way to make training exercises noisier. In the late 1970s the SAS's counter-terrorist wing saw that a loud bang and a bright light were what a team needed on its way through a door.
+
+They used them at the Iranian Embassy in 1980, and rescue teams everywhere have used them since. The steel body stays in one piece, and the holes let out the light and the noise.
+
+# smoke_nato
+Type: Coloured smoke grenade
+Country: United States
+In service: 1943 to today (the M18)
+Weight: 540 g
+Size: 146 mm tall
+Article: M18_smoke_grenade
+This one is in the style of the M18. In 1942 the US Army asked for coloured smoke that could be seen from 10,000 feet away, to mark where its own men were. The first version did not make enough of it, and the M18 replaced it in September 1943.
+
+It has hardly changed since. It marks a landing zone, or a target, or simply hides somebody running across a road.
+
+# pasgt
+Type: Combat helmet
+Country: United States
+In service: 1980s to the 2000s
+Material: 19 layers of Kevlar in resin
+Weight: 1.41 to 1.91 kg, depending on size
+Article: Personnel_Armor_System_for_Ground_Troops
+Fit: Cover | Olive green; Woodland; Desert; Chocolate chip; Urban; British DPM; Snow
+The PASGT was developed in the 1970s to replace the steel M1, which American soldiers had worn since the Second World War. It was first worn in action in Grenada in 1983 and became standard issue in 1985.
+
+Soldiers called it the Kevlar, or the K-pot. Lighter helmets began to replace it in the early 2000s.

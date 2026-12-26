@@ -1,0 +1,65 @@
+/* The armoury page only. It uses the colours and boxes of site.css, in a wider column. */
+.page.wide { width: 984px; }
+[v-cloak] { display: none; }
+
+.kinds { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 10px; }
+.kinds button, .turn button {
+  padding: 5px 10px; cursor: pointer;
+  border: 2px solid; border-color: var(--bevel-light) var(--bg) var(--bg) var(--bevel-light);
+  background: var(--surface-sink); color: var(--fg);
+  font-family: var(--font-display); font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;
+}
+.kinds button:hover, .turn button:hover { background: var(--border); }
+.kinds button[aria-pressed="true"] { background: var(--accent); color: var(--bg); border-color: var(--bg) var(--bevel-light) var(--bevel-light) var(--bg); }
+.kinds small { font-family: var(--font-mono); font-size: 11px; font-weight: 400; letter-spacing: 0; }
+
+.find { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin: 0 0 14px; }
+.find input {
+  width: 240px; max-width: 100%; padding: 6px 8px;
+  border: 2px solid; border-color: var(--bg) var(--bevel-light) var(--bevel-light) var(--bg);
+  background: var(--bg); color: var(--fg); font: inherit;
+}
+.find .count { color: var(--muted); font-family: var(--font-mono); font-size: 12px; }
+
+.rack { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 0; padding: 0; list-style: none; }
+.rack a {
+  display: block; height: 100%; background: var(--surface-sink); color: var(--fg); text-decoration: none;
+  border: 2px solid; border-color: var(--bevel-light) var(--bg) var(--bg) var(--bevel-light);
+}
+.rack a:hover { background: var(--accent-soft); color: var(--fg); }
+.rack img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; }
+.rack b { display: block; padding: 7px 9px 0; font-family: var(--font-display); font-size: 16px; font-weight: 600; line-height: 1.25; letter-spacing: 0.03em; }
+.rack span { display: block; padding: 0 9px 8px; color: var(--muted); font-size: 13px; }
+
+.crumbs { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; margin: 0 0 10px; font-size: 14px; }
+.box-body h1#item { margin: 0 0 10px; }
+h1#item:focus { outline: none; }
+.view { margin: 0 0 8px; }
+.view a { display: block; border: 2px solid; border-color: var(--bg) var(--bevel-light) var(--bevel-light) var(--bg); }
+.view img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; }
+.turn { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 8px; }
+.turn figcaption { text-align: center; font-size: 14px; }
+.turn small { display: block; color: var(--muted); font-family: var(--font-mono); font-size: 11px; }
+.reelstrip { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; margin: 0 0 16px; }
+.reelstrip button { padding: 0; cursor: pointer; background: none; border: 2px solid var(--border-dim); }
+.reelstrip button:hover { border-color: var(--chrome); }
+.reelstrip button[aria-current="true"] { border-color: var(--accent); }
+.reelstrip img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; }
+
+.box-body .facts + .note { margin-top: 6px; }
+.choices { display: flex; flex-wrap: wrap; gap: 2px 18px; margin: 0; padding: 0; list-style: none; }
+.choices button {
+  padding: 0; border: 0; cursor: pointer; background: none; color: var(--chrome);
+  font: inherit; text-align: left; text-decoration: underline; text-underline-offset: 2px;
+}
+.choices button:hover { color: var(--accent); }
+.choices button[aria-current="true"] { color: var(--fg); font-weight: 600; }
+
+@media (max-width: 720px) {
+  .rack { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .reelstrip { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
+@media (max-width: 420px) {
+  .rack { gap: 8px; }
+  .rack b { font-size: 15px; }
+}

@@ -18,6 +18,7 @@ The site is hand-made HTML and CSS in the repository root, served by GitHub Page
 | New screenshots | `media.html` as a `figure.shot`, the best one or two in the home page `.reel` if they beat what is there, and a news post if there are three or more. |
 | Roadmap progress | Edit `roadmap.html`. Post news when a stage finishes or the order changes. |
 | A new link or contact detail | `links.html`. No post unless it is how people get the game. |
+| A new or changed gun or piece of kit | The armoury page (see below), and a news post for new items. |
 | Copy fixes | Just fix them. No post. |
 
 Every visible change runs `news.py stamp`, so the "Last updated" date is accurate. `post` stamps for you.
@@ -72,6 +73,19 @@ The first time a build is downloadable, make `downloads.html` from `links.html`:
 
 Each line is one change a player would notice, labelled Added, Changed or Fixed. Leave out internal refactors. Keep every old version on the page; that history is the point. Link the news post to the version's anchor.
 
+## The armoury page
+
+`armoury.html` shows the open source armoury. Its words are in two files, each with its format explained at the top:
+
+- `tools/armoury.txt`: each item's name, calibre, size, folder and picture captions.
+- `tools/armoury-facts.txt`: its specs, history, Wikipedia article and what can be changed on it.
+
+`python3 tools/armoury.py <armoury checkout>` turns them into `js/armoury-data.js` and `img/armoury/`; never edit those by hand. Items whose pictures are not on this machine stay as they were published, so a change of words needs no pictures at all. Run `news.py bust` after it, so that returning visitors get the new list.
+
+How to take the pictures and fill in an entry is written up in the armoury repository, `skills/publishing/armoury-page/SKILL.md`. Only items on that repository's `main` go on the page, because each one links to its source there. The figures are the real weapon's; leave a row out rather than guess.
+
+Post news when items are added, one post for a batch: "Ten more guns in the armoury, from the Desert Eagle to the Barrett." New pictures or corrected facts need `news.py stamp` only.
+
 ## Procedure
 
 1. **Find out what changed.** Ask the owner, or read the game repository's log if they point you at it. Note the date the change happened. That is the post date, which is usually today.
@@ -79,7 +93,7 @@ Each line is one change a player would notice, labelled Added, Changed or Fixed.
 3. **Apply it.**
    - Post news: `python3 tools/news.py post '<text with inline HTML>' [--date YYYY-MM-DD]`. It adds the post to the rail on every page, marks the newest three posts as NEW!, moves anything past the fifth post to `news.html` (created the first time), and stamps the date.
    - Hand edits to `index.html`'s news box (fixing a typo in an old post): edit it, then run `news.py sync`. `index.html` is the master copy and other pages are overwritten from it.
-   - Changed `css/site.css` or `js/stars.js`: run `news.py bust` so returning visitors get the new file.
+   - Changed `css/site.css`, `css/armoury.css`, `js/stars.js` or `js/armoury.js`: run `news.py bust` so returning visitors get the new file.
    - Other changes: edit the page, then run `news.py stamp`.
 4. **Check.** Run `python3 tools/news.py check`. Fix every error. Read every warning. Placeholders (`class="hand"`) are allowed only if the owner knows they are there.
 5. **Preview.** Run `python3 -m http.server 8000` in the background and ask the owner to look at <http://localhost:8000/>. Stop the server afterwards.

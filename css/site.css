@@ -1,7 +1,7 @@
 /* Tango Down fan-site stylesheet.
    The nine brand tokens come from the game's interface spec; every other colour here is a
    mix of two of them. Layout follows a 2000s personal site: one fixed-width column, a left
-   navigation rail, bevelled boxes. No fonts or images are loaded from elsewhere; the one script asks GitHub for the star count. */
+   navigation rail, bevelled boxes. No fonts or images are loaded from elsewhere; the one script on every page asks GitHub for the star count. */
 
 :root {
   --bg:      oklch(0.155 0.020 215);

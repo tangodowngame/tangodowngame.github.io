@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Armoury | Tango Down</title>
+<meta name="description" content="Browse the Tango Down armoury: open source models of the pistols, rifles, machine guns, grenades and kit made for the game.">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/site.css?v=5">
+<link rel="stylesheet" href="css/armoury.css?v=4">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="page wide">
+
+<header class="bevel banner">
+  <a href="index.html"><img src="img/banner.svg" width="800" height="120" alt="Tango Down"></a>
+</header>
+
+<div class="bevel strip">
+  <span>Last updated: <strong>26 December 2026</strong></span>
+  <span>Best viewed at <strong>1024x768</strong></span>
+</div>
+
+<div class="cols">
+  <aside>
+    <nav class="box" aria-label="Main">
+      <h2>Menu</h2>
+      <ul class="nav"><li><a href="index.html">Home</a></li><li><a href="about.html">The game</a></li><li><a href="media.html">Media</a></li><li><a href="armoury.html" aria-current="page">Armoury</a></li><li><a href="roadmap.html">Roadmap</a></li><li><a href="downloads.html">Downloads</a></li><li><a href="links.html">Links</a></li></ul>
+    </nav>
+    <div class="box side-extra">
+      <h2>News</h2>
+      <div class="box-body">
+        <ul class="news">
+          <li>
+            <time datetime="2026-12-26">26 December 2026</time> <span class="new">NEW!</span>
+            <p>The armoury is open: 60 of the guns, grenades and kit made for the game, with pictures, specs and history. <a href="armoury.html">Have a look round the armoury</a>.</p>
+          </li>
+          <li>
+            <time datetime="2026-12-18">18 December 2026</time> <span class="new">NEW!</span>
+            <p>Tango Down is entered in the OpenGame Game Jam. The page has a short firing range and the links to the demo. <a href="https://opengame.io/g/x4jaezv9a9">Have a look on OpenGame</a>.</p>
+          </li>
+          <li>
+            <time datetime="2026-12-18">18 December 2026</time> <span class="new">NEW!</span>
+            <p>Version 0.1.6 of the demo adds hostage securing, leaning round corners and softer lighting. <a href="downloads.html#v0-1-6">See what changed on the downloads page</a>.</p>
+          </li>
+          <li>
+            <time datetime="2026-12-18">18 December 2026</time>
+            <p>Ten minutes of gameplay in the Kill House is up on YouTube. <a href="https://www.youtube.com/watch?v=v2wmsGFGyAo">Watch the video</a>.</p>
+          </li>
+          <li>
+            <time datetime="2026-12-15">15 December 2026</time>
+            <p>New screenshots from in game: the Finca after dark. <a href="media.html">Have a look on the media page</a>.</p>
+          </li>
+        </ul>
+        <p class="note"><a href="news.html">Older news</a></p>
+      </div>
+    </div>
+  </aside>
+
+  <main id="content">
+    <noscript>
+      <div class="box">
+        <h2>Armoury</h2>
+        <div class="box-body">
+          <p>This page needs JavaScript to show its pictures. The guns and kit are also on <a href="https://github.com/tangodowngame/tango-down-armoury">GitHub</a>, with a picture of each.</p>
+        </div>
+      </div>
+    </noscript>
+
+    <div id="armoury" v-cloak>
+      <div class="box" v-if="!item">
+        <h1>Armoury</h1>
+        <div class="box-body">
+          <p class="lead">The guns, grenades and kit made for Tango Down. Select one to look it over.</p>
+          <p>Each one is made in Blender by a Python script. The scripts are <a :href="REPO">open source on GitHub</a>, free to use in your own game under the MIT licence.</p>
+
+          <div class="kinds" role="group" aria-label="Kind">
+            <button v-for="k in kinds" :key="k.id" type="button" :aria-pressed="kind === k.id" @click="kind = k.id">{{ k.name }} <small>{{ k.count }}</small></button>
+          </div>
+          <div class="find">
+            <label for="find">Find</label>
+            <input id="find" v-model="find" type="search" placeholder="Name, calibre or country" autocomplete="off">
+            <span class="count" role="status">{{ shown.length }} shown</span>
+          </div>
+
+          <ul class="rack">
+            <li v-for="g in shown" :key="g.id">
+              <a :id="'card-' + g.id" :href="'#/' + g.id">
+                <img :src="pic(g, 0, true)" width="440" height="275" loading="lazy" alt="">
+                <b>{{ g.name }}</b>
+                <span>{{ g.calibre || KINDS[g.kind] }}</span>
+              </a>
+            </li>
+          </ul>
+          <p v-if="!shown.length">Nothing here matches that.</p>
+        </div>
+      </div>
+
+      <div class="box" v-else>
+        <h2>{{ KINDS[item.kind] }}</h2>
+        <div class="box-body">
+          <p class="crumbs">
+            <a :href="'#/'">Back to the armoury</a>
+            <span><a :href="'#/' + near(-1).id">Previous: {{ near(-1).name }}</a> | <a :href="'#/' + near(1).id">Next: {{ near(1).name }}</a></span>
+          </p>
+          <h1 id="item" tabindex="-1">{{ item.name }}</h1>
+          <p v-if="!item.history">{{ item.about }}</p>
+
+          <figure class="view">
+            <a :href="pic(item, at)"><img :src="pic(item, at)" width="1200" height="750" :alt="at ? item.name + ': ' + item.pics[at][1] : item.about"></a>
+            <div class="turn" v-if="item.pics.length > 1">
+              <button type="button" aria-label="Previous picture" @click="turn(-1)">&lt;</button>
+              <figcaption aria-live="polite">{{ item.pics[at][1] }} <small>{{ at + 1 }} of {{ item.pics.length }}</small></figcaption>
+              <button type="button" aria-label="Next picture" @click="turn(1)">&gt;</button>
+            </div>
+          </figure>
+          <div class="reelstrip" v-if="item.pics.length > 1">
+            <button v-for="(p, n) in item.pics" :key="p[0]" type="button" :aria-label="p[1]" :title="p[1]" :aria-current="n === at" @click="at = n"><img :src="pic(item, n, true)" width="440" height="275" alt=""></button>
+          </div>
+
+          <template v-if="item.fits && item.fits.length">
+            <h3>What you can change</h3>
+            <table class="facts">
+              <tr v-for="[part, choices] in item.fits" :key="part"><th scope="row">{{ part }}</th><td>
+                <ul class="choices">
+                  <li v-for="[say, n] in choices" :key="say"><button v-if="n !== undefined" type="button" :aria-current="n === at" @click="show(n)">{{ say }}</button><span v-else>{{ say }}</span></li>
+                </ul>
+              </td></tr>
+            </table>
+            <p class="note">The first of each is how the model comes. Select an underlined one to see its picture.</p>
+          </template>
+
+          <template v-if="item.real">
+            <h3>Specs</h3>
+            <table class="facts">
+              <tr v-if="item.calibre"><th scope="row">Calibre</th><td>{{ item.calibre }}</td></tr>
+              <tr v-for="[name, value] in item.real" :key="name"><th scope="row">{{ name }}</th><td>{{ value }}</td></tr>
+            </table>
+          </template>
+
+          <template v-if="item.history && item.history.length">
+            <h3>History</h3>
+            <p v-for="para in item.history" :key="para">{{ para }}</p>
+          </template>
+          <p class="note" v-if="item.article">Most of the figures and dates come from Wikipedia. <a :href="'https://en.wikipedia.org/wiki/' + item.article">Read the article</a>.</p>
+
+          <h3>Model Information</h3>
+          <table class="facts">
+            <tr v-if="item.length"><th scope="row">Length</th><td>{{ item.length }} mm</td></tr>
+            <tr v-if="item.triangles"><th scope="row">Triangles</th><td>{{ item.triangles }}</td></tr>
+            <tr><th scope="row">Source</th><td><a :href="REPO + '/tree/main/' + item.folder">{{ item.folder }}</a></td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<footer class="bevel footer">
+  <div class="counter">Visitor counter <span class="digits" aria-hidden="true"><span>0</span><span>0</span><span>4</span><span>8</span><span>2</span><span>7</span></span></div>
+  <div class="buttons"><img src="img/btn-best-viewed.svg" width="88" height="31" alt="Best viewed at 1024 by 768"><img src="img/btn-no-trackers.svg" width="88" height="31" alt="No cookies, no trackers"><img src="img/btn-hand-made.svg" width="88" height="31" alt="Hand made HTML and CSS"><img src="img/btn-ie6.svg" width="88" height="31" alt="Works great on Internet Explorer"><img src="img/btn-gamespy.svg" width="88" height="31" alt="GameSpy supported"><img src="img/btn-y2k.svg" width="88" height="31" alt="Y2K compliant"><img src="img/btn-construction.svg" width="88" height="31" alt="Under construction"><a class="ghbtn" href="https://github.com/tangodowngame/tangodowngame.github.io" title="Star Tango Down on GitHub"><img src="img/btn-github.svg" width="88" height="31" alt="GitHub"><span class="gh-stars">Star us</span></a></div>
+  <p>The counter is for show; this site counts nobody and keeps no logs.</p>
+  <p>Copyright 2026 Bruce Taylor. All rights reserved.</p>
+</footer>
+
+</div>
+<script src="js/stars.js?v=5" defer></script>
+<script src="js/vue.js?v=4" defer></script>
+<script src="js/armoury-data.js?v=4" defer></script>
+<script src="js/armoury.js?v=4" defer></script>
+</body>
+</html>

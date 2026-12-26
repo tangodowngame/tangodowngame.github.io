@@ -1,0 +1,578 @@
+The words and pictures of the armoury page. tools/armoury.py reads this file.
+
+Each item starts with "# " and these fields: id | kind | name | calibre | length in mm | triangles |
+folder in the armoury repository. Leave a field empty if there is nothing to say. Then one paragraph
+about it (the alt text of its main picture, and shown on the page only if armoury-facts.txt has no history
+for it), then one line a picture, "file: caption". An item gets the four standard views first
+(hero, right_hero, left, right). "m16a4/hero: caption" takes a picture from another folder, for a version with
+a build of its own. A line reading "only" means the item's one picture is the screenshot.png beside its build.
+
+# rpg_7 | launchers | RPG-7V | 85 mm rocket | 1323 | 19,212 | weapons/launchers/rpg_7
+An RPG-7V with a wooden heat guard, folding iron sights and both grips. The tube is open right through from the venturi to the muzzle, and the PG-7V rocket slides out of the front. The PGO-7 optical sight on its side bracket is an option. The length is with the rocket loaded; the launcher alone is 950 mm.
+state_rocket_out: The rocket drawn out
+state_empty_tube: Empty tube
+state_pgo7_sight: With the PGO-7 sight
+state_sights_folded: Iron sights folded
+close_warhead: The warhead
+close_rocket_motor: The rocket
+close_grip_and_trigger: Grip and trigger
+close_venturi: The venturi
+close_pgo7: The PGO-7 sight
+
+# beretta_92fs | pistols | Beretta 92FS | 9x19 mm | 217 | 14,170 | weapons/pistols/beretta_92fs
+A Beretta 92FS in matt black, with the open-top slide over the exposed barrel, chequered grips with the medallion, and a 15-round magazine. The slide, barrel, hammer, trigger and safety all move, and the breech shows the top round when the slide is back.
+state_slide_back: Slide back
+state_magazine_out: Magazine out
+state_hammer_cocked_safe: Hammer cocked, safety on
+close_open_slide_top_round: The top round in the open breech
+close_grip_and_trigger: Grip and trigger
+close_muzzle: Muzzle
+close_rear_sight_and_hammer: Rear sight and hammer
+close_sights_from_behind: The sights from behind
+
+# hk_g36 | rifles | HK G36K and G36C | 5.56x45 mm | 860 | 26,292 | weapons/rifles/hk_g36
+An HK G36K as sold in the late 1990s, with the dual-sight carry handle, a folding skeleton stock and a smoked clear magazine that shows its rounds. A shorter front end, a flat rail and a different stock turn it into the G36C, and the shared rifle suppressor fits both. The length is the G36K's.
+state_stock_folded: Stock folded
+state_suppressed: With the suppressor
+state_g36c: The G36C
+state_g36c_right: The G36C, right side
+state_g36c_stock_folded: The G36C, stock folded
+state_magazine_out: Magazine out
+close_magazine: The clear magazine
+close_receiver: Receiver
+close_sights_rear: The sights from behind
+close_muzzle: Muzzle
+
+# dragunov_svd | marksman | SVD Dragunov | 7.62x54 mm R | 1225 | 29,734 | weapons/marksman/dragunov_svd
+A Soviet SVD in laminated wood, with its thumbhole stock, cheek piece, slotted handguard and ten-round ribbed magazine. The PSO-1 scope is a shared attachment, and the iron sights work beneath it.
+state_without_scope: Iron sights only
+state_magazine_out: Magazine out
+state_carrier_back: Bolt carrier back
+close_scope: The PSO-1 scope
+close_receiver: Receiver
+close_grip_and_trigger: Grip and trigger
+close_handguard: Handguard
+close_stock_left: Stock and cheek piece
+close_muzzle: Muzzle
+
+# m249_saw | lmgs | M249 SAW | 5.56x45 mm | 1035 | 30,948 | weapons/lmgs/m249_saw
+The standard M249 of the 1990s, with its fixed plastic stock, long barrel, carry handle and feed cover. A 200-round green box hangs underneath, and a linked belt runs from it into the feed tray.
+state_cover_open: Feed cover open
+state_barrel_out: Barrel off
+state_box_out: Ammunition box off
+state_cocking: Cocking handle back
+close_box_and_belt: The box and belt
+close_feedway: The feedway
+close_receiver_left: Receiver
+close_grip_and_trigger: Grip and trigger
+close_carry_handle: Carry handle
+close_muzzle: Muzzle
+
+# ak_47 | rifles | AK-47 (Type 3) | 7.62x39 mm | 879 | 25,786 | weapons/rifles/ak_47
+A Soviet AK-47 Type 3, with the milled receiver, smooth top cover, plain muzzle nut and dark, knocked-about birch furniture. The ribbed 30-round magazine is the shared one that the AKM uses; the slab-sided one is an option.
+state_slab_magazine: With the slab-sided magazine
+state_magazine_out: Magazine out
+state_carrier_back_selector_down: Bolt carrier back
+state_rear_sight_up: Rear sight raised
+close_receiver_left: Milled receiver
+close_receiver_right: Selector and ejection port
+close_grip_and_trigger: Grip and trigger
+close_handguard: Handguard
+close_stock_left: Stock
+close_muzzle: Muzzle
+
+# sig_p226 | pistols | SIG P226 | 9x19 mm | 196 | 13,049 | weapons/pistols/sig_p226
+A SIG Sauer P226 of the 1980s and 1990s in black, with the folded-sheet slide, plain dust cover, wrap-round chequered grips and a 15-round magazine. The slide, barrel, hammer, trigger and decocker all move. The shared pistol suppressor is an option.
+state_suppressed: With the suppressor
+state_slide_back: Slide back
+state_hammer_cocked: Hammer cocked
+state_magazine_out: Magazine out
+close_controls_left: Controls
+close_open_breech: Open breech
+close_grip_right: Grip
+close_muzzle: Muzzle
+close_sights_from_behind: The sights from behind
+
+# ai_awp | marksman | Accuracy International Arctic Warfare | 7.62x51 mm | 1180 | 26,628 | weapons/marksman/ai_aw
+An Accuracy International Arctic Warfare in its olive green thumbhole stock, with a plain heavy barrel, clamp-on muzzle brake and ten-round magazine. The bolt lifts and slides, and the rail stays on the rifle when the 1990s day scope comes off.
+state_bolt_open: Bolt open
+state_without_scope: Without the scope
+state_cheek_piece_raised: Cheek piece raised
+state_magazine_out: Magazine out
+close_scope_left: The day scope
+close_bolt_and_safety: Bolt and safety
+close_thumbhole: The thumbhole stock
+close_grip_and_trigger: Grip and trigger
+close_muzzle: Muzzle brake
+
+# pkm | lmgs | PKM | 7.62x54 mm R | 1175 | 29,900 | weapons/lmgs/pkm
+A PKM in laminated wood, with a plain barrel and the long slotted flash hider. Its green 100-round box hangs under the receiver, with a short belt of rounds running up into the right side.
+state_cover_open: Feed cover open
+state_barrel_off: Barrel off
+state_box_out: Ammunition box off
+state_charging_handle_back: Charging handle back
+close_box_and_belt: The box and belt
+close_feed_open: The feed with its cover open
+close_receiver_left: Receiver
+close_carry_handle: Carry handle
+close_stock: Stock
+close_muzzle: Flash hider
+
+# sig_sg552 | rifles | SIG SG 552 and SG 551 | 5.56x45 mm | 733 | 26,031 | weapons/rifles/sig_sg552
+A SIG SG 552 Commando in grey-green paint and black plastic, with a folding skeleton stock, drum rear sight and a clear 30-round magazine. A longer front end turns it into the SG 551, and the shared rifle suppressor fits both. The length is the SG 552's with the stock out.
+state_stock_folded: Stock folded
+state_suppressed: With the suppressor
+state_sg551: The SG 551
+state_sg551_right: The SG 551, right side
+state_magazine_out: Magazine out
+close_magazine_left: The clear magazine
+close_receiver_left: Receiver
+close_hinge: Stock hinge
+close_rear_sight: Drum rear sight
+close_muzzle: Muzzle
+
+# colt_m1911a1 | pistols | Colt M1911A1 | .45 ACP | 216 | 11,896 | weapons/pistols/colt_m1911a1
+A military Colt M1911A1 in worn grey-black parkerising, with brown chequered plastic grips and a seven-round magazine. The hammer, slide, trigger, grip safety, thumb safety and slide stop are all separate parts that move.
+state_cocked_and_locked: Cocked and locked
+state_slide_locked_back: Slide locked back
+state_magazine_out: Magazine out
+close_controls_left: Controls
+close_open_breech: Open breech
+close_hammer_and_tang: Hammer and grip safety
+close_grip_right: Grip
+close_muzzle: Muzzle
+
+# imi_galil | rifles | IMI Galil SAR and ARM | 5.56x45 mm | 849 | 25,871 | weapons/rifles/imi_galil
+The IMI Galil SAR, with its black plastic guard, folding tubular stock and 35-round steel magazine. The ARM's long barrel and wooden guard are an option that replaces the short front end, and the shared rifle suppressor fits both. The length is the SAR's with the stock out.
+state_stock_folded: Stock folded
+state_arm_front: With the ARM's front end
+state_arm_front_right: The ARM's front end, right side
+state_suppressed: With the suppressor
+state_magazine_out: Magazine out
+close_receiver_left: Receiver
+close_handle: Cocking handle
+close_arm_guard: The ARM's wooden guard
+close_hinge: Stock hinge
+close_muzzle: Muzzle
+
+# m21_sws | marksman | M21 and M14 | 7.62x51 mm | 1126 | 26,728 | weapons/marksman/m21
+An M21, the US Army's scoped M14, in a dark walnut stock with the brown ribbed top guard, a 20-round magazine and a 3-9x scope on its side mount. Take off the scope and mount and it is a plain M14. There are two more finishes, green painted wood and sprayed snow camouflage, and a silencer.
+state_plain_m14_left: The plain M14
+state_od_hero: Green painted wood
+state_snow_hero: Snow camouflage
+state_snow_silenced_hero: Snow camouflage with the silencer
+state_walnut_silenced_left: Walnut with the silencer
+state_bolt_open: Bolt open
+state_magazine_out: Magazine out
+state_snow_stock: The snow camouflage up close
+close_scope_mount: The scope mount
+close_receiver_left_no_scope: The receiver without its scope
+close_grip_and_trigger: Grip and trigger
+
+# cz_75 | pistols | CZ 75B | 9x19 mm | 206 | 11,950 | weapons/pistols/cz_75
+A CZ 75B of the 1990s in satin black, with black chequered plastic grips, a bright steel trigger and a sixteen-round magazine. The slide, barrel, hammer, trigger, safety and slide stop are all separate parts that move.
+state_slide_locked_back: Slide locked back
+state_cocked_and_locked: Cocked and locked
+state_magazine_out: Magazine out
+close_controls_left: Controls
+close_open_breech: Open breech
+close_grip_right: Grip
+close_hammer_and_tang: Hammer
+close_muzzle: Muzzle
+
+# m16a2 | rifles | M16A2 | 5.56x45 mm | 1000 | 27,068 | weapons/rifles/m16_family
+An M16A2 with its carry handle forged into the upper receiver, round ribbed handguard and fixed stock. It shares its barrel, handguard and stock with the M16A4, and takes the windowed magazine, the C-Mag drum and the suppressor.
+state_suppressor: With the suppressor
+state_cmag: With the C-Mag
+state_window_magazine: With the windowed magazine
+state_bolt_back: Bolt back
+state_magazine_out: Magazine out
+close_carry_handle: Carry handle
+close_receiver_left: Receiver
+close_sight_picture: The sight picture
+close_front_sight: Front sight
+close_muzzle: Muzzle
+
+# vz_58 | rifles | Sa vz. 58 | 7.62x39 mm | 845 | 23,080 | weapons/rifles/vz_58
+A Czechoslovak Sa vz. 58 P in worn black enamel with pressed wood chip furniture, a fixed stock and its own 30-round light alloy magazine. The vz. 58 V's folding metal stock is an option, and the shared rifle suppressor fits the muzzle.
+state_v_stock: With the folding stock
+state_v_stock_folded: Folding stock, folded
+state_suppressed: With the suppressor
+state_bolt_back: Bolt back
+state_magazine_out: Magazine out
+close_wood_chip_stock: The wood chip stock
+close_receiver_left: Receiver
+close_handguard: Handguard
+close_rear_sight: Rear sight
+close_muzzle: Muzzle
+
+# rpk | lmgs | RPK | 7.62x39 mm | 1040 | 25,986 | weapons/lmgs/rpk
+A Soviet RPK light machine gun, with the stamped receiver, long heavy barrel, club-foot stock and red-brown laminated wood. It wears a 40-round steel magazine, and the 75-round drum is an option.
+state_drum: With the 75-round drum
+state_drum_right: The drum, right side
+state_carrier_back_selector_down: Bolt carrier back
+state_magazine_out: Magazine out
+close_magazine_drum: The drum up close
+close_receiver_left: Receiver
+close_grip_and_trigger: Grip and trigger
+close_handguard: Handguard
+close_stock_left: The club-foot stock
+close_muzzle: Muzzle
+
+# hk_mk23 | pistols | HK Mark 23 | .45 ACP | 245 | 12,514 | weapons/pistols/hk_mk23
+A production HK Mark 23 in black, with its threaded barrel, rubber ring and twelve-round magazine. The shared pistol suppressor screws on to the barrel's own thread. The slide, hammer, trigger, safety and decocking lever all move.
+state_suppressed: With the suppressor
+state_slide_locked_back: Slide locked back
+state_cocked_and_safe: Cocked, safety on
+state_magazine_out: Magazine out
+close_controls_left: Controls
+close_suppressor_joint: Where the suppressor meets the barrel
+close_open_breech: Open breech
+close_grip_right: Grip
+close_muzzle: Muzzle
+
+# l85a1 | rifles | L85A1 (SA80) | 5.56x45 mm | 785 | 27,030 | weapons/rifles/l85a1
+An L85A1 as first issued, with dull olive plastic, a carry handle holding the rear aperture, and the tall front sight. One option swaps both for the SUSAT on its sprung bracket.
+state_susat: With the SUSAT
+state_susat_right: The SUSAT, right side
+state_cover_open: Top cover open
+state_bolt_back: Bolt back
+state_magazine_out: Magazine out
+close_susat_left: The SUSAT up close
+close_receiver_left: Receiver
+close_carry_handle: Carry handle
+close_grip_and_trigger: Grip and trigger
+close_muzzle: Muzzle
+
+# m24_sws | marksman | M24 SWS | 7.62x51 mm | 1092 | 22,536 | weapons/marksman/m24
+An M24 sniper rifle in its near-black moulded stock, with a heavy plain barrel, a turning bolt, a hinged floorplate and a butt pad that slides out on two rods. The fixed 10x scope and its rings come off as one, and the bases stay on the rifle.
+state_bolt_open: Bolt open
+state_without_scope: Without the scope
+state_floorplate_open: Floorplate open
+state_butt_pad_out: Butt pad out
+close_scope_rings_and_bases: Scope rings and bases
+close_bolt_and_safety: Bolt and safety
+close_grip_and_trigger: Grip and trigger
+close_butt_pad_out: The butt pad on its rods
+close_muzzle: Muzzle
+
+# zastava_m70 | rifles | Zastava M70AB2 | 7.62x39 mm | 898 | 24,816 | weapons/rifles/zastava_m70
+A Yugoslav Zastava M70AB2 with its underfolding steel stock, three-slot wooden handguard, ribbed black grip and the grenade sight folded down on its gas block. It wears the shared ribbed 30-round AK magazine.
+state_stock_folded_left: Stock folded under
+state_stock_folded_under: Stock folded, from below
+state_grenade_sight_up: Grenade sight raised
+state_carrier_back_selector_down: Bolt carrier back
+state_magazine_out: Magazine out
+close_receiver_left: Receiver
+close_grenade_sight: The grenade sight folded down
+close_handguard_left: Handguard
+close_stock_arms: Stock arms
+close_muzzle: Muzzle
+
+# browning_hp | pistols | Browning Hi-Power Mk III | 9x19 mm | 199 | 11,992 | weapons/pistols/browning_hp
+A Browning Hi-Power Mk III with its spur hammer, black chequered plastic grips, fixed sights and 13-round magazine. The slide, hammer, trigger, safety and slide stop all move.
+state_slide_locked_back: Slide locked back
+state_cocked_and_locked: Cocked and locked
+state_magazine_out: Magazine out
+close_controls_left: Controls
+close_open_breech: Open breech
+close_hammer_and_tang: Hammer
+close_grip_left: Grip
+close_muzzle: Muzzle
+
+# as_val | rifles | AS Val | 9x39 mm | 875 | 24,454 | weapons/rifles/as_val
+The Soviet AS Val silenced assault rifle, with its fixed suppressor, folding tubular stock and 20-round plastic magazine. The PSO-1 scope is an option on the receiver's left rail, and the iron sights stay under it.
+state_scope_hero: With the PSO-1 scope
+state_scope_left: The scope, left side
+state_stock_folded_hero: Stock folded
+state_bolt_back: Bolt back
+state_magazine_out: Magazine out
+close_suppressor: The suppressor
+close_receiver_left: Receiver
+close_handguard: Handguard
+close_magazine: Magazine
+close_muzzle: Muzzle
+
+# vss_vintorez | marksman | VSS Vintorez | 9x39 mm | 894 | 28,082 | weapons/marksman/vss_vintorez
+The original VSS Vintorez silenced rifle, with its laminated thumbhole stock, 10-round plastic magazine and PSO-1 scope. Without the scope it keeps its iron sights and bare side rail.
+state_iron_sights_hero: Iron sights only
+state_iron_sights_left: Iron sights only, left side
+state_bolt_back: Bolt back
+state_magazine_out: Magazine out
+close_scope_left: The PSO-1 scope
+close_receiver_right: Receiver
+close_stock_left: Thumbhole stock
+close_suppressor: The suppressor
+close_muzzle: Muzzle
+
+# beretta_ar70 | rifles | Beretta AR70/90 | 5.56x45 mm | 998 | 24,750 | weapons/rifles/beretta_ar70
+A Beretta AR70/90 in dull black painted steel and black plastic, with its carry handle, round slotted handguard, ribbed grip and fixed stock. The SC70/90's skeleton stock is an option and folds to the right. It takes the shared STANAG magazine.
+state_skeleton: With the skeleton stock
+state_folded_right_hero: Skeleton stock folded
+state_bolt_back: Bolt back
+state_magazine_out: Magazine out
+close_carry_handle: Carry handle
+close_receiver_left: Receiver
+close_sight_picture: The sight picture
+close_handguard: Handguard
+close_muzzle: Muzzle
+
+# tokarev_tt33 | pistols | Tokarev TT-33 | 7.62x25 mm | 195 | 11,912 | weapons/pistols/tokarev_tt33
+A Tokarev TT-33 as made after 1947, with fine upright slide grooves, ribbed black grips with a star, and an eight-round magazine. The slide, hammer, trigger, slide stop and magazine all move.
+state_slide_locked_back: Slide locked back
+state_hammer_cocked: Hammer cocked
+state_magazine_out: Magazine out
+close_star: The star on the grip
+close_open_breech: Open breech
+close_hammer_and_tang: Hammer
+close_receiver_left: Trigger and grip
+close_muzzle: Muzzle
+
+# ak_103 | rifles | AK-103 | 7.62x39 mm | 944 | 24,638 | weapons/rifles/ak_103
+A Russian AK-103 with ribbed black plastic handguards, a chequered grip, the long two-chamber muzzle brake and a smooth black plastic 30-round magazine. The solid plastic stock folds to the gun's left on its hinge.
+state_stock_folded_left: Stock folded
+state_stock_folded_above: Stock folded, from above
+state_carrier_back_selector_down: Bolt carrier back
+state_magazine_out: Magazine out
+close_receiver_left: Receiver
+close_receiver_right: Selector and ejection port
+close_hinge_left: Stock hinge
+close_handguard_left: Handguard
+close_muzzle: Muzzle brake
+
+# fn_five_seven | pistols | FN Five-seveN | 5.7x28 mm | 208 | 11,979 | weapons/pistols/fn_five_seven
+The first FN Five-seveN of the late 1990s, with the round double-curved trigger guard, the plain dust cover without a rail, the dotted grip and low fixed sights. It is matt black all over apart from the steel barrel, and has a 20-round magazine.
+state_slide_locked_back: Slide locked back
+state_magazine_out: Magazine out
+state_trigger_pulled: Trigger pulled
+close_grip_left: Grip
+close_guard: Trigger guard
+close_open_breech: Open breech
+close_magazine: Magazine
+close_muzzle: Muzzle
+
+# mac_10 | smgs | Ingram MAC-10 | .45 ACP | 295 | 16,542 | weapons/smgs/mac_10
+An Ingram MAC-10 with its sliding wire stock and a 30-round magazine. The bolt and its knob, the trigger, the safety and both motions of the stock all move, and its two-stage suppressor is an option. The length is with the stock in.
+state_stock_out: Stock out
+state_suppressor_stock_out: With the suppressor, stock out
+state_suppressor_stock_in: With the suppressor, stock in
+state_bolt_back: Bolt back
+state_magazine_out: Magazine out
+close_receiver_left: Receiver
+close_grip_and_trigger: Grip and trigger
+close_port_bolt_back: The open port
+close_sights_and_knob: Sights and cocking knob
+close_muzzle: Muzzle
+
+# sawn_off | shotguns | Sawn-off IZh-43 | 12 gauge | 490 | 14,571 | weapons/shotguns/sawn_off
+A tired Baikal IZh-43 side-by-side with its barrels cut to 305 mm and its stock sawn off behind the grip. The barrels break open on their hinge, and the top lever, both triggers, the extractor and two shells are separate parts that move.
+state_open_with_shells: Broken open, loaded
+state_shells_out: Shells drawn out
+state_open_empty: Broken open, empty
+close_open_breech: The open breech
+close_shells: The two shells
+close_action_left: Action
+close_triggers: Both triggers
+close_grip: The sawn-off grip
+close_cut_end: The cut end of the stock
+close_muzzle: Muzzles
+
+# colt_733 | rifles | Colt Model 733 Commando | 5.56x45 mm | 749 | 25,962 | weapons/rifles/m16_family
+The Colt Model 733 Commando, with its 11.5 inch barrel, short ribbed handguard, fixed carry handle with the older drum rear sight, and the early two-position sliding stock. It takes the windowed magazine, the C-Mag drum and the suppressor.
+state_stock_in: Stock in
+state_suppressor: With the suppressor
+state_cmag: With the C-Mag
+state_window_magazine: With the windowed magazine
+state_cover_open_bolt_back: Dust cover open, bolt back
+state_magazine_out: Magazine out
+close_receiver_left: Receiver
+close_carry_handle: Carry handle
+close_handguard: Handguard
+close_front_sight_and_muzzle: Front sight and muzzle
+
+# glock_17 | pistols | Glock 17 | 9x19 mm | 201 | 9,482 | weapons/pistols/glock_17
+A Glock 17 with its finger-grooved frame and 17-round magazine. The shared pistol suppressor is an option.
+state_suppressed: With the suppressor
+rear: From behind
+top: From above
+
+# hk_usp | pistols | HK USP | .40 S&W | 194 | 10,916 | weapons/pistols/hk_usp
+An HK USP with its slab-sided slide, control lever and 13-round magazine. The shared pistol suppressor is an option.
+state_suppressed: With the suppressor
+rear: From behind
+top: From above
+
+# makarov_pm | pistols | Makarov PM | 9x18 mm | 162 | 14,858 | weapons/pistols/makarov_pm
+A Makarov PM in polished black, with its red-brown grip and star, and an eight-round magazine.
+rear: From behind
+top: From above
+
+# hk_mp5 | smgs | HK MP5 | 9x19 mm | 680 | 17,850 | weapons/smgs/hk_mp5
+An HK MP5 with a choice of parts: fixed or sliding stock, a handguard with a torch, two red dot sights, a windowed magazine, a C-Mag drum and a suppressor.
+state_sliding_stock: With the sliding stock
+state_red_dot: With the red dot sight
+state_cco: With the CCO sight
+state_torch: With the torch handguard
+state_suppressed: With the suppressor
+state_window_magazine: With the windowed magazine
+state_cmag: With the C-Mag drum
+state_sd: The MP5SD
+state_sd_sliding: The MP5SD with the sliding stock
+state_k: The MP5K
+state_pdw: The MP5K with its folding stock
+rear: From behind
+top: From above
+
+# hk_ump | smgs | HK UMP45 | .45 ACP | 690 | 23,976 | weapons/smgs/hk_ump
+An HK UMP45 with its skeleton stock and the 25-round magazine with a window down its side.
+state_red_dot: With the red dot sight
+state_foregrip: With the rails and foregrip
+state_suppressed: With the suppressor
+state_all: With the sight, foregrip and suppressor
+rear: From behind
+top: From above
+
+# imi_uzi | smgs | IMI Uzi | 9x19 mm | 470 | 14,728 | weapons/smgs/imi_uzi
+An Uzi with its folding metal stock, shown folded, and a 32-round magazine in the grip.
+state_stock_out: Stock out
+rear: From behind
+top: From above
+
+# fn_p90 | smgs | FN P90 | 5.7x28 mm | 505 | 15,246 | weapons/smgs/fn_p90
+An FN P90 with its smoked 50-round magazine lying along the top, showing the rounds inside.
+rear: From behind
+top: From above
+
+# skorpion_vz61 | smgs | Škorpion vz. 61 | .32 ACP | 271 | 20,846 | weapons/smgs/skorpion_vz61
+A Škorpion vz. 61 with its wire stock folded over the top, a wooden grip and a 20-round magazine.
+vz61_open/hero: Stock out
+vz61_open/left: Stock out, left side
+rear: From behind
+top: From above
+
+# m16_family | rifles | Colt M4A1 and M16A4 | 5.56x45 mm | 789 | 22,873 | weapons/rifles/m16_family
+One build makes the M4A1 and the M16A4 from shared parts. The carry handle, red dot sight, sliding stock, magazines and suppressor are separate options. The M16A2 and the Colt 733 come from the same build and have their own entries.
+state_red_dot: The M4A1 with the red dot sight
+state_suppressed: The M4A1 with the suppressor
+state_torch: The M4A1 with the torch
+state_all: The M4A1 with sight, torch and suppressor
+state_window_magazine: With the windowed magazine
+state_cmag: With the C-Mag drum
+m16a4/hero: The M16A4
+m16a4/right_hero: The M16A4, right side
+m16a4/state_red_dot: The M16A4 with the red dot sight
+rear: From behind
+top: From above
+
+# ak_family | rifles | AKM, AK-74 and AKS-74U | 7.62x39 mm, 5.45x39 mm | 880 | 24,846 | weapons/rifles/ak_family
+One build makes all three, sharing the parts that the real rifles share. The picture shows the AKM.
+state_ak74: The AK-74
+state_ak74_right: The AK-74, right side
+state_aks74u: The AKS-74U
+state_aks74u_right: The AKS-74U, right side
+state_mag_ag4: The AKM with the orange plastic magazine
+state_mag_slab: The AKM with the slab-sided magazine
+state_mag_waffle: The AKM with the waffle magazine
+state_ak74_bakelite: The AK-74 with the orange magazine
+state_ak74_black: The AK-74 with the black magazine
+rear: From behind
+top: From above
+
+# fn_fal | rifles | FN FAL | 7.62x51 mm | 1090 | 18,112 | weapons/rifles/fn_fal
+An FN FAL with black furniture and a 20-round steel magazine. The carry handle and a folding stock are options.
+state_carry_handle: With the carry handle
+state_folding_stock: With the folding stock
+rear: From behind
+top: From above
+
+# hk_g3 | rifles | HK G3A3 and G3A4 | 7.62x51 mm | 1024 | 24,904 | weapons/rifles/hk_g3
+An HK G3 with green furniture and a 20-round magazine. The G3A4's sliding stock and the 4x24 scope are options.
+state_g3a4: The G3A4 with its scope
+state_sliding_stock: With the sliding stock
+state_scope: With the 4x24 scope
+state_suppressed: With the suppressor
+rear: From behind
+top: From above
+
+# hk_33 | rifles | HK33 | 5.56x45 mm | 919 | 24,570 | weapons/rifles/hk_33
+An HK33, the 5.56 mm rifle built on the same roller-delayed action as the G3, in black with a 25-round magazine.
+state_suppressed: With the suppressor
+rear: From behind
+top: From above
+
+# famas | rifles | FAMAS | 5.56x45 mm | 757 | 22,822 | weapons/rifles/famas
+The French FAMAS, with its long carry handle over the cocking lever and a straight 25-round magazine behind the grip.
+state_red_dot: With the red dot sight
+state_suppressed: With the suppressor
+state_g2_guard: With the G2 trigger guard
+rear: From behind
+top: From above
+
+# steyr_aug | rifles | Steyr AUG A1 | 5.56x45 mm | 790 | 24,815 | weapons/rifles/steyr_aug
+A Steyr AUG A1 in green, with the scope built into its receiver, a folding foregrip and a clear 30-round magazine. The suppressor is an option. Some of its shapes were taken from a CC0 model; the armoury has the details.
+state_suppressed: With the suppressor
+rear: From behind
+top: From above
+
+# hk_psg1 | marksman | HK PSG1 | 7.62x51 mm | 1228 | 14,018 | weapons/marksman/hk_psg1
+An HK PSG1 with its long heavy barrel, adjustable stock, wooden target grip and scope.
+rear: From behind
+top: From above
+
+# remington_870 | shotguns | Remington 870 | 12 gauge | 981 | 12,200 | weapons/shotguns/remington_870
+A pump-action Remington 870 in black, with a plain fore-end and a fixed stock.
+rear: From behind
+top: From above
+
+# franchi_spas12 | shotguns | Franchi SPAS-12 | 12 gauge | 1041 | 23,232 | weapons/shotguns/franchi_spas12
+A Franchi SPAS-12 with its vented handguard and the folding stock with the hook on its end.
+state_fixed_stock: With the fixed stock
+rear: From behind
+top: From above
+
+# benelli_m4 | shotguns | Benelli M4 (XM1014) | 12 gauge | 1010 | 20,076 | weapons/shotguns/benelli_m4
+The Benelli M4, which the US Marines took on as the XM1014, with its pistol grip and sliding stock.
+state_red_dot: With the red dot sight
+state_fixed_stock: With the fixed stock
+rear: From behind
+top: From above
+
+# frag_nato | grenades | Fragmentation grenade, NATO | | | | weapons/grenades/frag_nato
+only
+A round green fragmentation grenade with a yellow band, safety lever and pull ring.
+
+# frag_warsaw | grenades | Fragmentation grenade, Warsaw Pact | | | | weapons/grenades/frag_warsaw
+only
+An egg-shaped green fragmentation grenade with a raised seam round its middle.
+
+# flashbang | grenades | Flashbang | | | | weapons/grenades/flashbang
+only
+A stun grenade in a vented steel body, with its safety lever and pull ring.
+
+# smoke_nato | grenades | Smoke grenade | | | | weapons/grenades/smoke_nato
+only
+A green smoke canister with a violet lid and lettering.
+
+# binoculars | equipment | Binoculars | | | | equipment/optics/binoculars
+only
+Green field binoculars with coated lenses.
+
+# goggles | equipment | Goggles | | | | equipment/optics/goggles
+only
+Protective goggles on an elastic strap, shaped to sit on the PASGT helmet.
+
+# heartbeat_sensor | equipment | Heartbeat sensor | | | | equipment/devices/heartbeat_sensor
+only
+A hand-held sensor with a small screen and rubber corners, invented for the game.
+
+# pouch_electronics | equipment | Electronics pouch | | | | equipment/pouches/pouch_electronics
+only
+A zipped green pouch with cables down its side, for an operative's electronics kit.
+
+# pouch_smoke | equipment | Smoke grenade pouch | | | | equipment/pouches/pouch_smoke
+only
+An open black pouch with a strap over the top, sized for the smoke grenade.
+
+# pasgt | armour | PASGT helmet | | | | armour/helmets/pasgt
+only
+A PASGT-pattern combat helmet with its green cloth cover and chinstrap.
